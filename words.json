@@ -1,0 +1,75 @@
+{
+  "day": 4,
+  "date": "12/28",
+  "title": "每日雅思词汇",
+  "slogan": "词汇攒够，考场不慌 ❄️",
+  "summary": "今日 5 词聚焦「社会 · 文化」话题，适合迁移类与文化类大作文。",
+  "writing": {
+    "topic": "社会 · 文化",
+    "en": "Cultural diversity enriches society, provided that mutual respect is maintained among different communities.",
+    "cn": "只要不同群体之间保持相互尊重，文化多样性就能丰富社会。",
+    "highlight": "provided that...（只要，引导条件状语）+ enriches（及物谓语），社会/文化类大作文条件论证高分句型"
+  },
+  "words": [
+    {
+      "word": "diversity",
+      "phonetic": "/daɪˈvɜːsəti/",
+      "pos": "n.",
+      "meaning": "多样性",
+      "emoji": "🌈",
+      "collocations": "cultural diversity / promote diversity",
+      "example": "Cultural diversity makes cities more vibrant and creative.",
+      "exampleCn": "文化多样性让城市更具活力与创造力。",
+      "ielts": "社会/文化类必备：cultural / linguistic diversity",
+      "syn": "近义：variety｜反义：uniformity"
+    },
+    {
+      "word": "heritage",
+      "phonetic": "/ˈherɪtɪdʒ/",
+      "pos": "n.",
+      "meaning": "遗产，传统",
+      "emoji": "🏛️",
+      "collocations": "cultural heritage / preserve heritage",
+      "example": "Old towns should be preserved as part of our cultural heritage.",
+      "exampleCn": "古镇应作为文化遗产的一部分加以保护。",
+      "ielts": "文化/旅游类话题：intangible cultural heritage",
+      "syn": "legacy, tradition"
+    },
+    {
+      "word": "assimilate",
+      "phonetic": "/əˈsɪmɪleɪt/",
+      "pos": "v.",
+      "meaning": "融入；同化",
+      "emoji": "🤝",
+      "collocations": "assimilate into a community / be assimilated",
+      "example": "Immigrants often struggle to assimilate into a new culture.",
+      "exampleCn": "移民往往难以融入一种新的文化。",
+      "ielts": "移民/文化类论证：assimilate into society",
+      "syn": "integrate, adapt"
+    },
+    {
+      "word": "cohesion",
+      "phonetic": "/kəʊˈhiːʒn/",
+      "pos": "n.",
+      "meaning": "凝聚力，团结",
+      "emoji": "🧬",
+      "collocations": "social cohesion / strengthen cohesion",
+      "example": "Shared values can strengthen social cohesion in a community.",
+      "exampleCn": "共同价值观能增强社区的社会凝聚力。",
+      "ielts": "社会类高频：social cohesion 常与 diversity 对照",
+      "syn": "unity, solidarity"
+    },
+    {
+      "word": "stereotype",
+      "phonetic": "/ˈsteriətaɪp/",
+      "pos": "n. / v.",
+      "meaning": "刻板印象",
+      "emoji": "🗯️",
+      "collocations": "gender stereotype / challenge stereotypes",
+      "example": "Education helps challenge harmful gender stereotypes.",
+      "exampleCn": "教育有助于挑战有害的性别刻板印象。",
+      "ielts": "性别/媒体类话题：break down stereotypes",
+      "syn": "preconception, generalization"
+    }
+  ]
+}
