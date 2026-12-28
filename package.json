@@ -1,0 +1,13 @@
+{
+  "name": "ielts-daily-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "每日雅思词汇 · 冬季雪景 3:4 竖版卡片 GitHub Actions 云端推送",
+  "scripts": {
+    "run": "node main.js",
+    "render": "node cloud-render.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

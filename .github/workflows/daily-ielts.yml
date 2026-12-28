@@ -1,0 +1,45 @@
+name: 每日雅思词汇·双群图片推送
+
+on:
+  schedule:
+    # UTC 04:00 = 北京时间 12:00（每天）
+    - cron: '0 4 * * *'
+  workflow_dispatch: # 支持手动触发测试
+
+permissions:
+  contents: write # 需提交渲染图片与去重台账
+
+concurrency:
+  group: daily-ielts
+  cancel-in-progress: false
+
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 安装 Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 安装中文字体与 Playwright Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          npm ci || npm install
+          npx playwright install chromium --with-deps
+
+      - name: 渲染并推送双群
+        env:
+          DING_WEBHOOK_1: ${{ secrets.DING_WEBHOOK_1 }}
+          DING_SECRET_1: ${{ secrets.DING_SECRET_1 }}
+          DING_WEBHOOK_2: ${{ secrets.DING_WEBHOOK_2 }}
+          DING_SECRET_2: ${{ secrets.DING_SECRET_2 }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_REF_NAME: ${{ github.ref_name }}
+        run: node main.js

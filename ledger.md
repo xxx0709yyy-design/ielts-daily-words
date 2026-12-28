@@ -1,0 +1,27 @@
+# 每日雅思词汇推送台账（云端）
+
+用途：记录已推送词汇，供 GitHub Actions 云端任务计算 Day 编号与去重。
+由 main.js 在双群推送成功后自动追加，请勿手动删除历史条目。
+
+## 已推送词汇清单
+
+### Day 1（2026-12-26）
+1. analyze
+2. significant
+3. contribute
+4. perspective
+5. sustainable
+
+### Day 2（2026-12-27）
+1. curriculum
+2. innovation
+3. demographic
+4. incentive
+5. wellbeing
+
+### Day 3（2026-12-28）
+1. mitigate
+2. accessible
+3. urbanisation
+4. subsidy
+5. obesity

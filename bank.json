@@ -1,0 +1,732 @@
+[
+  {
+    "day": 4,
+    "slogan": "词汇攒够，考场不慌 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 文化」话题，适合迁移类与文化类大作文。",
+    "writing": {
+      "topic": "社会 · 文化",
+      "en": "Cultural diversity enriches society, provided that mutual respect is maintained among different communities.",
+      "cn": "只要不同群体之间保持相互尊重，文化多样性就能丰富社会。",
+      "highlight": "provided that...（只要，引导条件状语）+ enriches（及物谓语），社会/文化类大作文条件论证高分句型"
+    },
+    "words": [
+      {
+        "word": "diversity",
+        "phonetic": "/daɪˈvɜːsəti/",
+        "pos": "n.",
+        "meaning": "多样性",
+        "emoji": "🌈",
+        "collocations": "cultural diversity / promote diversity",
+        "example": "Cultural diversity makes cities more vibrant and creative.",
+        "exampleCn": "文化多样性让城市更具活力与创造力。",
+        "ielts": "社会/文化类必备：cultural / linguistic diversity",
+        "syn": "近义：variety｜反义：uniformity"
+      },
+      {
+        "word": "heritage",
+        "phonetic": "/ˈherɪtɪdʒ/",
+        "pos": "n.",
+        "meaning": "遗产，传统",
+        "emoji": "🏛️",
+        "collocations": "cultural heritage / preserve heritage",
+        "example": "Old towns should be preserved as part of our cultural heritage.",
+        "exampleCn": "古镇应作为文化遗产的一部分加以保护。",
+        "ielts": "文化/旅游类话题：intangible cultural heritage",
+        "syn": "legacy, tradition"
+      },
+      {
+        "word": "assimilate",
+        "phonetic": "/əˈsɪmɪleɪt/",
+        "pos": "v.",
+        "meaning": "融入；同化",
+        "emoji": "🤝",
+        "collocations": "assimilate into a community / be assimilated",
+        "example": "Immigrants often struggle to assimilate into a new culture.",
+        "exampleCn": "移民往往难以融入一种新的文化。",
+        "ielts": "移民/文化类论证：assimilate into society",
+        "syn": "integrate, adapt"
+      },
+      {
+        "word": "cohesion",
+        "phonetic": "/kəʊˈhiːʒn/",
+        "pos": "n.",
+        "meaning": "凝聚力，团结",
+        "emoji": "🧬",
+        "collocations": "social cohesion / strengthen cohesion",
+        "example": "Shared values can strengthen social cohesion in a community.",
+        "exampleCn": "共同价值观能增强社区的社会凝聚力。",
+        "ielts": "社会类高频：social cohesion 常与 diversity 对照",
+        "syn": "unity, solidarity"
+      },
+      {
+        "word": "stereotype",
+        "phonetic": "/ˈsteriətaɪp/",
+        "pos": "n. / v.",
+        "meaning": "刻板印象",
+        "emoji": "🗯️",
+        "collocations": "gender stereotype / challenge stereotypes",
+        "example": "Education helps challenge harmful gender stereotypes.",
+        "exampleCn": "教育有助于挑战有害的性别刻板印象。",
+        "ielts": "性别/媒体类话题：break down stereotypes",
+        "syn": "preconception, generalization"
+      }
+    ]
+  },
+  {
+    "day": 5,
+    "slogan": "每天五词，离上岸更近 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 媒体」话题，适配人工智能与隐私类作文。",
+    "writing": {
+      "topic": "科技 · 隐私",
+      "en": "While automation boosts efficiency, safeguards must be put in place to protect personal data from misuse.",
+      "cn": "尽管自动化提升了效率，但仍须建立保障措施以防个人数据被滥用。",
+      "highlight": "While...（让步）+ must be put in place（被动语态）+ to protect（目的状语），科技类大作文让步+对策高分句型"
+    },
+    "words": [
+      {
+        "word": "automate",
+        "phonetic": "/ˈɔːtəmeɪt/",
+        "pos": "v.",
+        "meaning": "使自动化",
+        "emoji": "⚙️",
+        "collocations": "automate processes / automate routine tasks",
+        "example": "Many factories have automated their production lines.",
+        "exampleCn": "许多工厂已使生产线实现自动化。",
+        "ielts": "科技/就业类：automation (n.) 常与 job displacement 搭配",
+        "syn": "mechanise, robotise"
+      },
+      {
+        "word": "artificial",
+        "phonetic": "/ˌɑːtɪˈfɪʃl/",
+        "pos": "adj.",
+        "meaning": "人造的；人工的",
+        "emoji": "🤖",
+        "collocations": "artificial intelligence / artificial light",
+        "example": "Artificial intelligence is reshaping the way we work.",
+        "exampleCn": "人工智能正在重塑我们的工作方式。",
+        "ielts": "科技类高频：artificial intelligence (AI)",
+        "syn": "近义：synthetic｜反义：natural"
+      },
+      {
+        "word": "privacy",
+        "phonetic": "/ˈpraɪvəsi/",
+        "pos": "n.",
+        "meaning": "隐私",
+        "emoji": "🔒",
+        "collocations": "data privacy / protect privacy / privacy policy",
+        "example": "Strict laws are needed to safeguard online privacy.",
+        "exampleCn": "需要严格法律来保护网络隐私。",
+        "ielts": "科技/网络类：invasion of privacy",
+        "syn": "confidentiality"
+      },
+      {
+        "word": "surveillance",
+        "phonetic": "/səˈveɪləns/",
+        "pos": "n.",
+        "meaning": "监控，监视",
+        "emoji": "📷",
+        "collocations": "mass surveillance / CCTV surveillance",
+        "example": "Mass surveillance in public spaces raises ethical concerns.",
+        "exampleCn": "公共场所的大规模监控引发伦理担忧。",
+        "ielts": "科技/社会类论证：under surveillance",
+        "syn": "monitoring, observation"
+      },
+      {
+        "word": "obsolete",
+        "phonetic": "/ˈɒbsəliːt/",
+        "pos": "adj.",
+        "meaning": "过时的，被淘汰的",
+        "emoji": "📴",
+        "collocations": "become obsolete / obsolete skills",
+        "example": "Rapid technological change makes some skills obsolete.",
+        "exampleCn": "快速的技术变革使某些技能遭到淘汰。",
+        "ielts": "科技/教育类：render sth obsolete",
+        "syn": "近义：outdated｜反义：current"
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "slogan": "雪落无声，进步有形 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 资源」话题，适配气候变化与生态保护类作文。",
+    "writing": {
+      "topic": "环境 · 生态",
+      "en": "Unless carbon emissions are curbed, the depletion of natural resources will become irreversible.",
+      "cn": "除非遏制碳排放，否则自然资源的枯竭将变得不可逆转。",
+      "highlight": "Unless...（除非，引导条件）+ will become irreversible（将来结果），环境类大作文条件+后果高分句型"
+    },
+    "words": [
+      {
+        "word": "emissions",
+        "phonetic": "/ɪˈmɪʃnz/",
+        "pos": "n.",
+        "meaning": "排放（物）",
+        "emoji": "🏭",
+        "collocations": "carbon emissions / cut emissions",
+        "example": "Cities must reduce carbon emissions to meet climate targets.",
+        "exampleCn": "城市必须减少碳排放以实现气候目标。",
+        "ielts": "环境类必备：greenhouse / carbon emissions",
+        "syn": "output, discharge"
+      },
+      {
+        "word": "conservation",
+        "phonetic": "/ˌkɒnsəˈveɪʃn/",
+        "pos": "n.",
+        "meaning": "保护，保存",
+        "emoji": "🌿",
+        "collocations": "wildlife conservation / energy conservation",
+        "example": "Wildlife conservation requires long-term funding and cooperation.",
+        "exampleCn": "野生动物保护需要长期资金与国际合作。",
+        "ielts": "环境类话题：conservation of natural habitats",
+        "syn": "preservation, protection"
+      },
+      {
+        "word": "biodiversity",
+        "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+        "pos": "n.",
+        "meaning": "生物多样性",
+        "emoji": "🦋",
+        "collocations": "loss of biodiversity / protect biodiversity",
+        "example": "Deforestation poses a serious threat to biodiversity.",
+        "exampleCn": "森林砍伐对生物多样性构成严重威胁。",
+        "ielts": "环境类高频：preserve biodiversity",
+        "syn": "biological variety"
+      },
+      {
+        "word": "depletion",
+        "phonetic": "/dɪˈpliːʃn/",
+        "pos": "n.",
+        "meaning": "枯竭，耗尽",
+        "emoji": "🛢️",
+        "collocations": "resource depletion / depletion of fossil fuels",
+        "example": "The depletion of groundwater threatens agricultural output.",
+        "exampleCn": "地下水枯竭威胁农业产出。",
+        "ielts": "环境/资源类：the depletion of natural resources",
+        "syn": "exhaustion, drain"
+      },
+      {
+        "word": "resilient",
+        "phonetic": "/rɪˈzɪliənt/",
+        "pos": "adj.",
+        "meaning": "有韧性的，能复原的",
+        "emoji": "🌱",
+        "collocations": "resilient infrastructure / climate-resilient",
+        "example": "Resilient infrastructure helps cities withstand extreme weather.",
+        "exampleCn": "有韧性的基础设施帮助城市抵御极端天气。",
+        "ielts": "环境/城市类：build climate-resilient communities",
+        "syn": "adaptable, robust"
+      }
+    ]
+  },
+  {
+    "day": 7,
+    "slogan": "稳扎稳打，词汇 daily up ❄️",
+    "summary": "今日 5 词聚焦「经济 · 就业」话题，适配经济政策与职场类作文。",
+    "writing": {
+      "topic": "经济 · 就业",
+      "en": "Raising productivity, rather than merely cutting costs, offers a more sustainable path out of recession.",
+      "cn": "提高生产率而非单纯削减成本，才是走出经济衰退更可持续的路径。",
+      "highlight": "rather than...（而非，对比结构）+ offers a... path（提供路径），经济类大作文对比论证高分句型"
+    },
+    "words": [
+      {
+        "word": "inflation",
+        "phonetic": "/ɪnˈfleɪʃn/",
+        "pos": "n.",
+        "meaning": "通货膨胀",
+        "emoji": "📊",
+        "collocations": "rising inflation / control inflation",
+        "example": "High inflation erodes the purchasing power of households.",
+        "exampleCn": "高通胀侵蚀家庭的购买力。",
+        "ielts": "经济类高频：inflation rate",
+        "syn": "反义：deflation"
+      },
+      {
+        "word": "productivity",
+        "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+        "pos": "n.",
+        "meaning": "生产率，生产力",
+        "emoji": "📈",
+        "collocations": "boost productivity / labour productivity",
+        "example": "Investment in training can boost worker productivity.",
+        "exampleCn": "投资培训可提升劳动者生产率。",
+        "ielts": "经济/职场类：improve / raise productivity",
+        "syn": "output, efficiency"
+      },
+      {
+        "word": "recession",
+        "phonetic": "/rɪˈseʃn/",
+        "pos": "n.",
+        "meaning": "经济衰退",
+        "emoji": "📉",
+        "collocations": "economic recession / emerge from recession",
+        "example": "During a recession, consumer spending tends to decline.",
+        "exampleCn": "经济衰退期间，消费支出往往下降。",
+        "ielts": "经济类话题：trigger / weather a recession",
+        "syn": "downturn, slump"
+      },
+      {
+        "word": "employment",
+        "phonetic": "/ɪmˈplɔɪmənt/",
+        "pos": "n.",
+        "meaning": "就业，雇佣",
+        "emoji": "💼",
+        "collocations": "full employment / employment opportunities",
+        "example": "Green industries are creating new employment opportunities.",
+        "exampleCn": "绿色产业正在创造新的就业机会。",
+        "ielts": "就业类必备：job / employment opportunities",
+        "syn": "反义：unemployment"
+      },
+      {
+        "word": "inequality",
+        "phonetic": "/ˌɪnɪˈkwɒləti/",
+        "pos": "n.",
+        "meaning": "不平等",
+        "emoji": "⚖️",
+        "collocations": "income inequality / reduce inequality",
+        "example": "Progressive taxation can help narrow income inequality.",
+        "exampleCn": "累进税制有助于缩小收入不平等。",
+        "ielts": "社会/经济类：income / social inequality",
+        "syn": "反义：equality"
+      }
+    ]
+  },
+  {
+    "day": 8,
+    "slogan": "积累每一天，自信进考场 ❄️",
+    "summary": "今日 5 词聚焦「教育 · 学习」话题，适配教学法与评估类作文。",
+    "writing": {
+      "topic": "教育 · 评估",
+      "en": "Continuous assessment is more conducive to deep learning than a single high-stakes examination.",
+      "cn": "相比一考定终身的高风险考试，持续性评估更有利于深度学习。",
+      "highlight": "be conducive to（有利于，后接名词/动名词）+ more... than...（比较结构），教育类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "pedagogy",
+        "phonetic": "/ˈpedəɡɒdʒi/",
+        "pos": "n.",
+        "meaning": "教学法，教育学",
+        "emoji": "📚",
+        "collocations": "traditional pedagogy / modern pedagogy",
+        "example": "Modern pedagogy emphasises active student participation.",
+        "exampleCn": "现代教学法强调学生的主动参与。",
+        "ielts": "教育类进阶词：teaching pedagogy",
+        "syn": "teaching method"
+      },
+      {
+        "word": "literacy",
+        "phonetic": "/ˈlɪtərəsi/",
+        "pos": "n.",
+        "meaning": "读写能力；素养",
+        "emoji": "✍️",
+        "collocations": "digital literacy / financial literacy",
+        "example": "Digital literacy is now essential for participating in society.",
+        "exampleCn": "数字素养如今是参与社会生活的必备能力。",
+        "ielts": "教育/科技类：digital / media literacy",
+        "syn": "competence, proficiency"
+      },
+      {
+        "word": "retention",
+        "phonetic": "/rɪˈtenʃn/",
+        "pos": "n.",
+        "meaning": "记忆保持；留存",
+        "emoji": "🧠",
+        "collocations": "knowledge retention / information retention",
+        "example": "Spaced repetition improves long-term knowledge retention.",
+        "exampleCn": "间隔重复有助于长期知识记忆的保持。",
+        "ielts": "教育/学习类：improve retention of information",
+        "syn": "recollection, memory"
+      },
+      {
+        "word": "assessment",
+        "phonetic": "/əˈsesmənt/",
+        "pos": "n.",
+        "meaning": "评估，考核",
+        "emoji": "📝",
+        "collocations": "continuous assessment / form of assessment",
+        "example": "Continuous assessment reduces the pressure of final exams.",
+        "exampleCn": "持续性评估减轻了期末考试的压力。",
+        "ielts": "教育类高频：formative / summative assessment",
+        "syn": "evaluation, appraisal"
+      },
+      {
+        "word": "discipline",
+        "phonetic": "/ˈdɪsəplɪn/",
+        "pos": "n. / v.",
+        "meaning": "纪律；学科；管教",
+        "emoji": "📏",
+        "collocations": "self-discipline / academic discipline / strict discipline",
+        "example": "Self-discipline is vital for independent online learning.",
+        "exampleCn": "自律对自主在线学习至关重要。",
+        "ielts": "教育类一词多义：school discipline（校规）/ academic discipline（学科）",
+        "syn": "self-control, field of study"
+      }
+    ]
+  },
+  {
+    "day": 9,
+    "slogan": "冬日蓄能，稳步向前 ❄️",
+    "summary": "今日 5 词聚焦「健康 · 医疗」话题，适配生活方式与公共健康类作文。",
+    "writing": {
+      "topic": "健康 · 生活方式",
+      "en": "Preventing chronic illness through better nutrition and regular exercise is far more cost-effective than treating it.",
+      "cn": "通过改善营养与规律运动来预防慢性病，远比患病后治疗更具成本效益。",
+      "highlight": "动名词作主语 + far more... than...（比较强调）+ cost-effective，健康类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "chronic",
+        "phonetic": "/ˈkrɒnɪk/",
+        "pos": "adj.",
+        "meaning": "慢性的，长期性的",
+        "emoji": "🩺",
+        "collocations": "chronic disease / chronic illness",
+        "example": "Poor diet is a leading cause of chronic disease.",
+        "exampleCn": "不良饮食是慢性病的主要成因之一。",
+        "ielts": "健康类高频：chronic conditions",
+        "syn": "反义：acute"
+      },
+      {
+        "word": "prevention",
+        "phonetic": "/prɪˈvenʃn/",
+        "pos": "n.",
+        "meaning": "预防",
+        "emoji": "🛡️",
+        "collocations": "disease prevention / prevention programmes",
+        "example": "Public health campaigns focus on disease prevention.",
+        "exampleCn": "公共卫生宣传侧重疾病预防。",
+        "ielts": "健康类金句：prevention is better than cure",
+        "syn": "prophylaxis"
+      },
+      {
+        "word": "sedentary",
+        "phonetic": "/ˈsedəntəri/",
+        "pos": "adj.",
+        "meaning": "久坐的，缺乏运动的",
+        "emoji": "🪑",
+        "collocations": "sedentary lifestyle / sedentary work",
+        "example": "A sedentary lifestyle increases the risk of heart disease.",
+        "exampleCn": "久坐不动的生活方式增加心脏病风险。",
+        "ielts": "健康类话题：lead a sedentary life",
+        "syn": "反义：active"
+      },
+      {
+        "word": "nutrition",
+        "phonetic": "/njuˈtrɪʃn/",
+        "pos": "n.",
+        "meaning": "营养",
+        "emoji": "🥗",
+        "collocations": "balanced nutrition / poor nutrition",
+        "example": "School meals should provide children with balanced nutrition.",
+        "exampleCn": "校园餐应为儿童提供均衡营养。",
+        "ielts": "健康/教育类：nutritional (adj.) value",
+        "syn": "diet, nourishment"
+      },
+      {
+        "word": "lifespan",
+        "phonetic": "/ˈlaɪfspæn/",
+        "pos": "n.",
+        "meaning": "寿命，预期寿命",
+        "emoji": "🕰️",
+        "collocations": "average lifespan / extend lifespan",
+        "example": "Better healthcare has extended the average lifespan.",
+        "exampleCn": "更完善的医疗延长了平均寿命。",
+        "ielts": "健康/社会类：life expectancy 近义替换",
+        "syn": "life expectancy"
+      }
+    ]
+  },
+  {
+    "day": 10,
+    "slogan": "背词不辍，好运将至 ❄️",
+    "summary": "今日 5 词聚焦「城市 · 交通」话题，适配交通拥堵与城市规划类作文。",
+    "writing": {
+      "topic": "城市 · 交通",
+      "en": "Investing in reliable public transport is the most effective way to ease congestion without expanding road capacity.",
+      "cn": "投资可靠的公共交通，是无需扩建道路即可缓解拥堵的最有效方式。",
+      "highlight": "动名词作主语 + the most effective way to... + without...（伴随否定），城市/交通类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "congestion",
+        "phonetic": "/kənˈdʒestʃən/",
+        "pos": "n.",
+        "meaning": "拥堵，拥挤",
+        "emoji": "🚗",
+        "collocations": "traffic congestion / ease congestion",
+        "example": "Congestion charging has reduced traffic in the city centre.",
+        "exampleCn": "拥堵收费减少了市中心的交通流量。",
+        "ielts": "交通类必备：traffic / road congestion",
+        "syn": "gridlock, overcrowding"
+      },
+      {
+        "word": "infrastructure",
+        "phonetic": "/ˈɪnfrəstrʌktʃə/",
+        "pos": "n.",
+        "meaning": "基础设施",
+        "emoji": "🏗️",
+        "collocations": "public infrastructure / invest in infrastructure",
+        "example": "Governments must invest in ageing public infrastructure.",
+        "exampleCn": "政府必须投资改造老化的公共基础设施。",
+        "ielts": "城市/经济类高频：transport infrastructure",
+        "syn": "facilities, framework"
+      },
+      {
+        "word": "commute",
+        "phonetic": "/kəˈmjuːt/",
+        "pos": "v. / n.",
+        "meaning": "通勤",
+        "emoji": "🚆",
+        "collocations": "daily commute / commute to work",
+        "example": "Remote work has shortened many people's daily commute.",
+        "exampleCn": "远程办公缩短了许多人的日常通勤。",
+        "ielts": "交通/职场类：commuting time / commuters (n.)",
+        "syn": "travel to work"
+      },
+      {
+        "word": "pedestrian",
+        "phonetic": "/pəˈdestriən/",
+        "pos": "n. / adj.",
+        "meaning": "行人；步行的",
+        "emoji": "🚶",
+        "collocations": "pedestrian zone / pedestrian-friendly",
+        "example": "Creating pedestrian zones makes city centres safer.",
+        "exampleCn": "设立步行区让市中心更安全。",
+        "ielts": "城市规划类：pedestrian-friendly design",
+        "syn": "walker, foot traffic"
+      },
+      {
+        "word": "sprawl",
+        "phonetic": "/sprɔːl/",
+        "pos": "n. / v.",
+        "meaning": "（城市）无序扩张",
+        "emoji": "🗺️",
+        "collocations": "urban sprawl / suburban sprawl",
+        "example": "Urban sprawl consumes farmland and lengthens commutes.",
+        "exampleCn": "城市无序扩张侵占农田并拉长通勤距离。",
+        "ielts": "城市类进阶词：curb urban sprawl",
+        "syn": "expansion, spread"
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "slogan": "词句在手，写作不愁 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 家庭」话题，适配人口老龄化与家庭结构类作文。",
+    "writing": {
+      "topic": "社会 · 家庭",
+      "en": "As families grow smaller and the elderly population rises, intergenerational solidarity becomes increasingly vital.",
+      "cn": "随着家庭规模缩小、老年人口增加，代际团结变得愈发重要。",
+      "highlight": "As...（随着，引导时间/原因状语）+ becomes increasingly vital，社会/人口类大作文背景铺垫高分句型"
+    },
+    "words": [
+      {
+        "word": "nuclear",
+        "phonetic": "/ˈnjuːkliə/",
+        "pos": "adj.",
+        "meaning": "核心的（小家庭的）",
+        "emoji": "🏠",
+        "collocations": "nuclear family / extended family",
+        "example": "The nuclear family has gradually replaced the extended family.",
+        "exampleCn": "小家庭已逐渐取代大家庭。",
+        "ielts": "家庭类话题：nuclear vs extended family",
+        "syn": "对比：extended"
+      },
+      {
+        "word": "elderly",
+        "phonetic": "/ˈeldəli/",
+        "pos": "adj. / n.",
+        "meaning": "年长的；老年人",
+        "emoji": "👴",
+        "collocations": "the elderly / elderly care",
+        "example": "Community services should better support the elderly.",
+        "exampleCn": "社区服务应更好地支持老年人。",
+        "ielts": "人口类高频：the elderly / ageing population",
+        "syn": "senior, aged"
+      },
+      {
+        "word": "dependency",
+        "phonetic": "/dɪˈpendənsi/",
+        "pos": "n.",
+        "meaning": "依赖，扶养",
+        "emoji": "🧷",
+        "collocations": "dependency ratio / financial dependency",
+        "example": "A falling birth rate raises the old-age dependency ratio.",
+        "exampleCn": "出生率下降抬高了老年抚养比。",
+        "ielts": "人口/经济类：old-age dependency ratio",
+        "syn": "reliance"
+      },
+      {
+        "word": "solidarity",
+        "phonetic": "/ˌsɒlɪˈdærəti/",
+        "pos": "n.",
+        "meaning": "团结，休戚与共",
+        "emoji": "🤲",
+        "collocations": "intergenerational solidarity / social solidarity",
+        "example": "Intergenerational solidarity eases the burden of elder care.",
+        "exampleCn": "代际团结减轻了养老照护的负担。",
+        "ielts": "社会类话题：foster social solidarity",
+        "syn": "unity, cohesion"
+      },
+      {
+        "word": "migration",
+        "phonetic": "/maɪˈɡreɪʃn/",
+        "pos": "n.",
+        "meaning": "迁移，移民",
+        "emoji": "🧳",
+        "collocations": "rural-to-urban migration / labour migration",
+        "example": "Rural-to-urban migration reshapes the labour market.",
+        "exampleCn": "农村向城市迁移重塑了劳动力市场。",
+        "ielts": "社会/人口类：migrant (n.) / internal migration",
+        "syn": "movement, immigration"
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "slogan": "厚积薄发，静待花开 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 伦理」话题，适配算法偏见与平台治理类作文。",
+    "writing": {
+      "topic": "科技 · 伦理",
+      "en": "Algorithmic decisions must be transparent and accountable if they are to earn public trust.",
+      "cn": "算法决策若要赢得公众信任，就必须透明且可问责。",
+      "highlight": "must be + 并列形容词 + if they are to...（若要，条件状语），科技伦理类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "algorithm",
+        "phonetic": "/ˈælɡərɪðəm/",
+        "pos": "n.",
+        "meaning": "算法",
+        "emoji": "🧮",
+        "collocations": "search algorithm / algorithmic (adj.) bias",
+        "example": "Recommendation algorithms shape what users see online.",
+        "exampleCn": "推荐算法决定了用户在线看到的内容。",
+        "ielts": "科技类高频：algorithmic decision-making",
+        "syn": "procedure, formula"
+      },
+      {
+        "word": "bias",
+        "phonetic": "/ˈbaɪəs/",
+        "pos": "n.",
+        "meaning": "偏见，偏差",
+        "emoji": "⚖️",
+        "collocations": "algorithmic bias / racial bias / eliminate bias",
+        "example": "Biased training data can reinforce social inequality.",
+        "exampleCn": "有偏差的训练数据会加剧社会不平等。",
+        "ielts": "科技/社会类：bias against / in favour of",
+        "syn": "prejudice, partiality"
+      },
+      {
+        "word": "transparency",
+        "phonetic": "/trænsˈpærənsi/",
+        "pos": "n.",
+        "meaning": "透明度，公开性",
+        "emoji": "🔍",
+        "collocations": "data transparency / demand transparency",
+        "example": "Platforms should offer greater transparency about data use.",
+        "exampleCn": "平台应在数据使用上提供更高透明度。",
+        "ielts": "科技/治理类：transparent (adj.) / accountability",
+        "syn": "openness, clarity"
+      },
+      {
+        "word": "accountability",
+        "phonetic": "/əˌkaʊntəˈbɪləti/",
+        "pos": "n.",
+        "meaning": "问责制，责任",
+        "emoji": "📋",
+        "collocations": "hold sb accountable / corporate accountability",
+        "example": "Clear regulations ensure corporate accountability for data breaches.",
+        "exampleCn": "明确法规确保企业对数据泄露承担问责责任。",
+        "ielts": "科技/政治类：accountable (adj.) to the public",
+        "syn": "responsibility, liability"
+      },
+      {
+        "word": "authentication",
+        "phonetic": "/ɔːˌθentɪˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "身份验证，认证",
+        "emoji": "🔐",
+        "collocations": "two-factor authentication / identity authentication",
+        "example": "Two-factor authentication reduces the risk of account theft.",
+        "exampleCn": "双重身份验证降低了账号被盗风险。",
+        "ielts": "科技/安全类：authenticate (v.) a user",
+        "syn": "verification, validation"
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "slogan": "日拱一卒，功不唐捐 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 消费」话题，适配消费主义与可持续消费类作文。",
+    "writing": {
+      "topic": "经济 · 消费",
+      "en": "Rather than encouraging overconsumption, advertising should promote durable products and responsible spending.",
+      "cn": "广告不应鼓励过度消费，而应推广耐用产品与理性消费。",
+      "highlight": "Rather than...（而非，句首对比）+ should promote（情态动词建议），经济/消费类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "consumer",
+        "phonetic": "/kənˈsjuːmə/",
+        "pos": "n.",
+        "meaning": "消费者",
+        "emoji": "🛍️",
+        "collocations": "consumer behaviour / consumer rights",
+        "example": "Rising prices have changed consumer behaviour.",
+        "exampleCn": "物价上涨改变了消费者行为。",
+        "ielts": "经济/商业类：consumerism (n. 消费主义)",
+        "syn": "buyer, purchaser"
+      },
+      {
+        "word": "expenditure",
+        "phonetic": "/ɪkˈspendɪtʃə/",
+        "pos": "n.",
+        "meaning": "支出，开销",
+        "emoji": "💳",
+        "collocations": "household expenditure / public expenditure",
+        "example": "Household expenditure on essentials has risen sharply.",
+        "exampleCn": "家庭在必需品上的支出大幅上升。",
+        "ielts": "经济类小作文/大作文：government expenditure",
+        "syn": "spending, outlay"
+      },
+      {
+        "word": "affordability",
+        "phonetic": "/əˌfɔːdəˈbɪləti/",
+        "pos": "n.",
+        "meaning": "可负担性，买得起",
+        "emoji": "🏷️",
+        "collocations": "housing affordability / improve affordability",
+        "example": "Housing affordability is a pressing concern for young adults.",
+        "exampleCn": "住房可负担性是年轻人迫在眉睫的担忧。",
+        "ielts": "经济/社会类：affordable (adj.) housing",
+        "syn": "反义：unaffordability"
+      },
+      {
+        "word": "durable",
+        "phonetic": "/ˈdjʊərəbl/",
+        "pos": "adj.",
+        "meaning": "耐用的，持久的",
+        "emoji": "🧱",
+        "collocations": "durable goods / durable materials",
+        "example": "Durable products generate less waste over time.",
+        "exampleCn": "耐用产品长期来看产生的垃圾更少。",
+        "ielts": "环境/消费类：durable vs disposable",
+        "syn": "long-lasting｜反义：disposable"
+      },
+      {
+        "word": "marketing",
+        "phonetic": "/ˈmɑːkɪtɪŋ/",
+        "pos": "n.",
+        "meaning": "营销，市场推广",
+        "emoji": "📣",
+        "collocations": "aggressive marketing / misleading marketing",
+        "example": "Misleading marketing pressures consumers into impulse buying.",
+        "exampleCn": "误导性营销促使消费者冲动购买。",
+        "ielts": "商业/社会类：marketing strategies / advertise",
+        "syn": "promotion, advertising"
+      }
+    ]
+  }
+]
