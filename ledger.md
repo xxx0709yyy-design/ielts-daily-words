@@ -25,3 +25,10 @@
 3. urbanisation
 4. subsidy
 5. obesity
+
+### Day 4（2026-12-28）
+1. diversity
+2. heritage
+3. assimilate
+4. cohesion
+5. stereotype
