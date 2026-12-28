@@ -48,6 +48,15 @@
 Actions 标签 → 选择「每日雅思词汇·双群图片推送」→ Run workflow。
 确认两群收到 Day 4 卡片、且 `ledger.md` 追加了 Day 4 记录，即上线成功。此后每天 12:00 自动运行。
 
+## 命令行一键部署（推荐，需安装 GitHub CLI `gh`）
+
+若已安装 `gh` 并登录，可用 `setup.sh` 一次完成「建公开仓库 + 上传 + 配 4 个 Secrets」：
+
+1. 安装并登录 `gh`（Windows：`winget install GitHub.cli`；登录：`gh auth login`，按提示用浏览器授权）
+2. 复制 `.env.example` 为 `.env`，填入 `REPO_NAME` 与 4 个机器人凭据（`.env` 已被 `.gitignore` 忽略，不会上传）
+3. 在 Git Bash 中运行 `bash setup.sh`
+4. 运行 `gh workflow run daily-ielts.yml` 手动试跑，`gh run watch` 查看结果
+
 ## 图片公网 URL 说明
 
 - 默认使用 jsDelivr 且锁定 commit SHA：`https://cdn.jsdelivr.net/gh/{owner}/{repo}@{sha}/cards/dayN.png`，避免分支缓存延迟、每天文件名独立无冲突。
