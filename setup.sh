@@ -27,8 +27,10 @@ else
   gh repo create "$REPO_NAME" --public --source=. --remote=origin --push
 fi
 
-# 2. 开启 Actions 写权限（提交图片与台账）
-gh api -X PUT "repos/$REPO/actions/permissions" -f permission=write >/dev/null
+# 2. 开启 Actions GITHUB_TOKEN 写权限（提交图片与台账）
+gh api -X PUT "repos/$REPO/actions/permissions/workflow" \
+  -F default_workflow_permissions=write \
+  -F can_approve_pull_request_reviews=false >/dev/null
 
 # 3. 配置 4 个 Secrets（Secret 留空则按关键词模式，无需）
 printf '%s' "$DING_WEBHOOK_1" | gh secret set DING_WEBHOOK_1 --repo "$REPO"

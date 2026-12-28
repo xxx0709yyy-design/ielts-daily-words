@@ -728,5 +728,2195 @@
         "syn": "promotion, advertising"
       }
     ]
+  },
+  {
+    "day": 14,
+    "slogan": "词句日新，考场随心 ❄️",
+    "summary": "今日 5 词聚焦「教育 · 公平」话题，适配教育机会与阶层流动类作文。",
+    "writing": {
+      "topic": "教育 · 公平",
+      "en": "Equal access to quality education is the most reliable engine of social mobility.",
+      "cn": "平等获得优质教育是促进社会流动最可靠的引擎。",
+      "highlight": "Equal access to...（对等获取）+ the most reliable engine of（最高级比喻），教育/社会类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "equitable",
+        "phonetic": "/ˈekwɪtəbl/",
+        "pos": "adj.",
+        "meaning": "公平合理的",
+        "emoji": "⚖️",
+        "collocations": "equitable distribution / equitable access",
+        "example": "Resources should be distributed in an equitable manner.",
+        "exampleCn": "资源应以公平合理的方式分配。",
+        "ielts": "社会/经济类：equitable 比 equal 更强调「公正合理」",
+        "syn": "fair, impartial"
+      },
+      {
+        "word": "underprivileged",
+        "phonetic": "/ˌʌndəˈprɪvəlɪdʒd/",
+        "pos": "adj.",
+        "meaning": "弱势的，贫困的",
+        "emoji": "🤝",
+        "collocations": "underprivileged children / underprivileged groups",
+        "example": "Scholarships help underprivileged students pursue higher education.",
+        "exampleCn": "奖学金帮助弱势学生接受高等教育。",
+        "ielts": "教育/社会类：the underprivileged 指代弱势群体",
+        "syn": "disadvantaged, impoverished"
+      },
+      {
+        "word": "scholarship",
+        "phonetic": "/ˈskɒləʃɪp/",
+        "pos": "n.",
+        "meaning": "奖学金；学识",
+        "emoji": "🎓",
+        "collocations": "award a scholarship / merit-based scholarship",
+        "example": "Need-based scholarships widen access to university.",
+        "exampleCn": "助学金扩大了大学入学机会。",
+        "ielts": "教育类话题：provide / offer scholarships",
+        "syn": "grant, bursary"
+      },
+      {
+        "word": "enrolment",
+        "phonetic": "/ɪnˈrəʊlmənt/",
+        "pos": "n.",
+        "meaning": "入学，注册（人数）",
+        "emoji": "📋",
+        "collocations": "school enrolment / enrolment rate",
+        "example": "Girls' enrolment in primary schools has risen sharply.",
+        "exampleCn": "女童小学入学率大幅上升。",
+        "ielts": "教育类小作文/大作文：enrolment rates",
+        "syn": "registration, admission"
+      },
+      {
+        "word": "meritocracy",
+        "phonetic": "/ˌmerɪˈtɒkrəsi/",
+        "pos": "n.",
+        "meaning": "精英体制，唯才是举",
+        "emoji": "🏅",
+        "collocations": "a meritocratic society / merit-based selection",
+        "example": "A genuine meritocracy rewards ability rather than background.",
+        "exampleCn": "真正的精英体制奖励能力而非出身。",
+        "ielts": "教育/社会类进阶词：meritocratic (adj.)",
+        "syn": "反义：nepotism"
+      }
+    ]
+  },
+  {
+    "day": 15,
+    "slogan": "每天五词，稳稳向前 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 沟通」话题，适配数字连接与虚拟交互类作文。",
+    "writing": {
+      "topic": "科技 · 沟通",
+      "en": "Digital connectivity has shrunk geographical distance, yet genuine understanding still requires empathy.",
+      "cn": "数字连接缩短了地理距离，但真正的理解仍需共情。",
+      "highlight": "yet 转折并列 + still requires（让步后强调），科技/社会类大作文辩证高分句型"
+    },
+    "words": [
+      {
+        "word": "connectivity",
+        "phonetic": "/ˌkɒnekˈtɪvəti/",
+        "pos": "n.",
+        "meaning": "连通性，网络连接",
+        "emoji": "📶",
+        "collocations": "high-speed connectivity / improve connectivity",
+        "example": "Reliable connectivity is essential for remote regions.",
+        "exampleCn": "可靠的网络连接对偏远地区至关重要。",
+        "ielts": "科技/基础设施类：digital connectivity",
+        "syn": "linkage, access"
+      },
+      {
+        "word": "digitalise",
+        "phonetic": "/ˈdɪdʒɪtəlaɪz/",
+        "pos": "v.",
+        "meaning": "使数字化",
+        "emoji": "💾",
+        "collocations": "digitalise records / digitalise services",
+        "example": "Many public services have been digitalised in recent years.",
+        "exampleCn": "近年来许多公共服务已实现数字化。",
+        "ielts": "科技类高频：digitalisation (n.)",
+        "syn": "digitize, computerise"
+      },
+      {
+        "word": "platform",
+        "phonetic": "/ˈplætfɔːm/",
+        "pos": "n.",
+        "meaning": "平台（数字/技术）",
+        "emoji": "🖥️",
+        "collocations": "online platform / digital platform",
+        "example": "Online platforms connect creators with global audiences.",
+        "exampleCn": "在线平台将创作者与全球受众连接起来。",
+        "ielts": "科技/经济类：platform economy",
+        "syn": "portal, network"
+      },
+      {
+        "word": "bandwidth",
+        "phonetic": "/ˈbændwɪdθ/",
+        "pos": "n.",
+        "meaning": "带宽；信息承载能力",
+        "emoji": "🌐",
+        "collocations": "internet bandwidth / limited bandwidth",
+        "example": "Rural areas often lack sufficient internet bandwidth.",
+        "exampleCn": "农村地区往往缺乏足够的网络带宽。",
+        "ielts": "科技类话题：bandwidth infrastructure",
+        "syn": "capacity, throughput"
+      },
+      {
+        "word": "virtual",
+        "phonetic": "/ˈvɜːtʃuəl/",
+        "pos": "adj.",
+        "meaning": "虚拟的；实际上的",
+        "emoji": "🕶️",
+        "collocations": "virtual reality / virtual meeting / virtual learning",
+        "example": "Virtual classrooms have expanded educational reach.",
+        "exampleCn": "虚拟课堂扩大了教育的覆盖面。",
+        "ielts": "科技/教育类：virtual vs face-to-face",
+        "syn": "近义：digital｜反义：physical"
+      }
+    ]
+  },
+  {
+    "day": 16,
+    "slogan": "雪夜磨词，晨光见功 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 气候」话题，适配极端天气与能源转型类作文。",
+    "writing": {
+      "topic": "环境 · 气候",
+      "en": "Transitioning to renewable energy is no longer optional but an urgent necessity for climate stability.",
+      "cn": "转向可再生能源已非可选项，而是维系气候稳定的紧迫必需。",
+      "highlight": "no longer... but...（不再是…而是…，对比强调）+ an urgent necessity，环境类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "greenhouse",
+        "phonetic": "/ˈɡriːnhaʊs/",
+        "pos": "n. / adj.",
+        "meaning": "温室；温室的",
+        "emoji": "🌡️",
+        "collocations": "greenhouse gas / greenhouse effect",
+        "example": "Greenhouse gases trap heat in the atmosphere.",
+        "exampleCn": "温室气体将热量困在大气层中。",
+        "ielts": "环境类必备：greenhouse gas emissions",
+        "syn": "conservatory"
+      },
+      {
+        "word": "drought",
+        "phonetic": "/draʊt/",
+        "pos": "n.",
+        "meaning": "干旱",
+        "emoji": "🏜️",
+        "collocations": "prolonged drought / drought-resistant crops",
+        "example": "Prolonged drought has devastated rural harvests.",
+        "exampleCn": "持续干旱重创了农村收成。",
+        "ielts": "环境/农业类：experiencing severe drought",
+        "syn": "dry spell｜反义：flood"
+      },
+      {
+        "word": "glacier",
+        "phonetic": "/ˈɡleɪʃə/",
+        "pos": "n.",
+        "meaning": "冰川",
+        "emoji": "🏔️",
+        "collocations": "melting glaciers / glacier retreat",
+        "example": "Melting glaciers contribute to rising sea levels.",
+        "exampleCn": "冰川融化助推海平面上升。",
+        "ielts": "环境类话题：the retreat of glaciers",
+        "syn": "ice mass"
+      },
+      {
+        "word": "afforestation",
+        "phonetic": "/əˌfɒrɪˈsteɪʃn/",
+        "pos": "n.",
+        "meaning": "植树造林",
+        "emoji": "🌳",
+        "collocations": "afforestation programmes / large-scale afforestation",
+        "example": "Afforestation helps absorb carbon dioxide and prevent erosion.",
+        "exampleCn": "植树造林有助于吸收二氧化碳并防止水土流失。",
+        "ielts": "环境类进阶词：afforestation vs deforestation",
+        "syn": "reforestation｜反义：deforestation"
+      },
+      {
+        "word": "renewable",
+        "phonetic": "/rɪˈnjuːəbl/",
+        "pos": "adj.",
+        "meaning": "可再生的",
+        "emoji": "☀️",
+        "collocations": "renewable energy / renewable resources",
+        "example": "Wind and solar are the fastest-growing renewable sources.",
+        "exampleCn": "风能与太阳能是增长最快的可再生能源。",
+        "ielts": "环境/能源类必备：renewable energy",
+        "syn": "反义：non-renewable"
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "slogan": "词海拾贝，日日有得 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 贸易」话题，适配全球化与国际贸易类作文。",
+    "writing": {
+      "topic": "经济 · 贸易",
+      "en": "Although free trade boosts overall efficiency, its benefits are rarely shared evenly across societies.",
+      "cn": "尽管自由贸易提升了整体效率，其收益却很少在社会中均匀分配。",
+      "highlight": "Although...（让步）+ are rarely shared evenly（被动+否定副词），经济类大作文辩证高分句型"
+    },
+    "words": [
+      {
+        "word": "import",
+        "phonetic": "/ɪmˈpɔːt/",
+        "pos": "v. / n.",
+        "meaning": "进口",
+        "emoji": "📦",
+        "collocations": "import goods / import tariffs",
+        "example": "The country imports most of its electronic components.",
+        "exampleCn": "该国大部分电子元件依赖进口。",
+        "ielts": "经济/贸易类：imports vs exports",
+        "syn": "反义：export"
+      },
+      {
+        "word": "export",
+        "phonetic": "/ɪkˈspɔːt/",
+        "pos": "v. / n.",
+        "meaning": "出口",
+        "emoji": "🚢",
+        "collocations": "export markets / export growth",
+        "example": "Agricultural exports are vital to the rural economy.",
+        "exampleCn": "农产品出口对农村经济至关重要。",
+        "ielts": "经济/贸易类：export-oriented economy",
+        "syn": "反义：import"
+      },
+      {
+        "word": "tariff",
+        "phonetic": "/ˈtærɪf/",
+        "pos": "n.",
+        "meaning": "关税",
+        "emoji": "🧾",
+        "collocations": "impose tariffs / trade tariffs",
+        "example": "Higher tariffs can protect domestic industries but raise prices.",
+        "exampleCn": "提高关税可保护本土产业，却会推高物价。",
+        "ielts": "经济/贸易类：trade tariff barriers",
+        "syn": "duty, levy"
+      },
+      {
+        "word": "deficit",
+        "phonetic": "/ˈdefɪsɪt/",
+        "pos": "n.",
+        "meaning": "赤字，逆差",
+        "emoji": "📉",
+        "collocations": "trade deficit / budget deficit",
+        "example": "A persistent trade deficit worries economists.",
+        "exampleCn": "持续的贸易逆差令经济学家担忧。",
+        "ielts": "经济类高频：trade / fiscal deficit",
+        "syn": "反义：surplus"
+      },
+      {
+        "word": "globalisation",
+        "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/",
+        "pos": "n.",
+        "meaning": "全球化",
+        "emoji": "🌍",
+        "collocations": "economic globalisation / the pace of globalisation",
+        "example": "Globalisation has accelerated the spread of ideas and capital.",
+        "exampleCn": "全球化加速了思想与资本的流动。",
+        "ielts": "经济/社会类：globalised (adj.) economy",
+        "syn": "internationalisation"
+      }
+    ]
+  },
+  {
+    "day": 18,
+    "slogan": "每天进步，终会抵达 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 法治」话题，适配犯罪治理与刑罚改革类作文。",
+    "writing": {
+      "topic": "社会 · 法治",
+      "en": "Rehabilitation, rather than punishment alone, offers a more humane response to minor offences.",
+      "cn": "对轻罪而言，改造矫治而非单纯惩罚是更人道的回应。",
+      "highlight": "rather than...（而非，对比）+ alone（仅仅）+ a more humane response，社会/法律类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "penal",
+        "phonetic": "/ˈpiːnl/",
+        "pos": "adj.",
+        "meaning": "刑罚的，刑事的",
+        "emoji": "⚖️",
+        "collocations": "penal system / penal reform",
+        "example": "Many countries are rethinking their penal policies.",
+        "exampleCn": "许多国家正重新审视其刑罚政策。",
+        "ielts": "社会/法律类：penal system 替换 prison system",
+        "syn": "punitive, criminal"
+      },
+      {
+        "word": "deter",
+        "phonetic": "/dɪˈtɜː/",
+        "pos": "v.",
+        "meaning": "威慑，制止",
+        "emoji": "🛡️",
+        "collocations": "deter crime / deter potential offenders",
+        "example": "Harsh sentences do not always deter crime effectively.",
+        "exampleCn": "重刑并不总能有效遏制犯罪。",
+        "ielts": "法律类论证：deterrence (n.) / act as a deterrent",
+        "syn": "discourage, prevent"
+      },
+      {
+        "word": "rehabilitation",
+        "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+        "pos": "n.",
+        "meaning": "改造，康复",
+        "emoji": "🌱",
+        "collocations": "offender rehabilitation / rehabilitation programmes",
+        "example": "Rehabilitation programmes reduce the likelihood of reoffending.",
+        "exampleCn": "改造项目降低了再次犯罪的可能性。",
+        "ielts": "法律/社会类：rehabilitate (v.) offenders",
+        "syn": "reform, reintegration"
+      },
+      {
+        "word": "recidivism",
+        "phonetic": "/rɪˈsɪdɪvɪzəm/",
+        "pos": "n.",
+        "meaning": "累犯，再犯率",
+        "emoji": "🔁",
+        "collocations": "reduce recidivism / recidivism rate",
+        "example": "Education in prison can lower rates of recidivism.",
+        "exampleCn": "狱中教育可降低再犯率。",
+        "ielts": "法律类进阶词：reoffending 的同义替换",
+        "syn": "reoffending"
+      },
+      {
+        "word": "law-abiding",
+        "phonetic": "/lɔː əˈbaɪdɪŋ/",
+        "pos": "adj.",
+        "meaning": "守法的",
+        "emoji": "🕊️",
+        "collocations": "law-abiding citizens / law-abiding behaviour",
+        "example": "Severe penalties should target serious criminals, not law-abiding citizens.",
+        "exampleCn": "严厉处罚应针对严重罪犯，而非守法公民。",
+        "ielts": "社会/法律类：law-abiding members of society",
+        "syn": "compliant, lawful"
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "slogan": "雪落无声，词力渐增 ❄️",
+    "summary": "今日 5 词聚焦「健康 · 心理」话题，适配心理健康与压力管理类作文。",
+    "writing": {
+      "topic": "健康 · 心理",
+      "en": "Treating mental health with the same urgency as physical illness would remove a long-standing stigma.",
+      "cn": "以对待身体疾病的紧迫感对待心理健康，将消除长期存在的污名。",
+      "highlight": "动名词作主语 + with the same... as...（同级比较）+ would remove（虚拟结果），健康类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "anxiety",
+        "phonetic": "/æŋˈzaɪəti/",
+        "pos": "n.",
+        "meaning": "焦虑",
+        "emoji": "😰",
+        "collocations": "social anxiety / anxiety disorders",
+        "example": "Academic pressure can trigger anxiety among students.",
+        "exampleCn": "学业压力会引发学生焦虑。",
+        "ielts": "健康类高频：anxiety (n.) / anxious (adj.)",
+        "syn": "unease, worry"
+      },
+      {
+        "word": "burnout",
+        "phonetic": "/ˈbɜːnaʊt/",
+        "pos": "n.",
+        "meaning": "倦怠，精疲力竭",
+        "emoji": "🔋",
+        "collocations": "workplace burnout / suffer burnout",
+        "example": "Excessive overtime is a leading cause of employee burnout.",
+        "exampleCn": "过度加班是员工职业倦怠的主要诱因。",
+        "ielts": "健康/职场类：occupational burnout",
+        "syn": "exhaustion"
+      },
+      {
+        "word": "therapy",
+        "phonetic": "/ˈθerəpi/",
+        "pos": "n.",
+        "meaning": "治疗，心理疗法",
+        "emoji": "🛋️",
+        "collocations": "cognitive behavioural therapy / seek therapy",
+        "example": "Talking therapy is effective for many mood disorders.",
+        "exampleCn": "谈话疗法对多种情绪障碍有效。",
+        "ielts": "健康类话题：psychological therapy",
+        "syn": "treatment, counselling"
+      },
+      {
+        "word": "insomnia",
+        "phonetic": "/ɪnˈsɒmniə/",
+        "pos": "n.",
+        "meaning": "失眠",
+        "emoji": "🌙",
+        "collocations": "chronic insomnia / insomnia symptoms",
+        "example": "Constant screen use before bed may worsen insomnia.",
+        "exampleCn": "睡前长时间看屏幕可能加重失眠。",
+        "ielts": "健康类话题：sleep disorders / insomnia",
+        "syn": "sleeplessness"
+      },
+      {
+        "word": "mindfulness",
+        "phonetic": "/ˈmaɪndfəlnəs/",
+        "pos": "n.",
+        "meaning": "正念，专注当下",
+        "emoji": "🧘",
+        "collocations": "mindfulness meditation / practice mindfulness",
+        "example": "Mindfulness exercises help students manage exam stress.",
+        "exampleCn": "正念练习帮助学生管理考试压力。",
+        "ielts": "健康/教育类进阶词：mindful (adj.)",
+        "syn": "awareness, presence"
+      }
+    ]
+  },
+  {
+    "day": 20,
+    "slogan": "词汇筑基，写作生辉 ❄️",
+    "summary": "今日 5 词聚焦「教育 · 技能」话题，适配职业教育与技能培训类作文。",
+    "writing": {
+      "topic": "教育 · 技能",
+      "en": "Vocational training should be valued as highly as academic study, given the shortage of skilled workers.",
+      "cn": "鉴于技术工人短缺，职业教育应与学术教育同等受重视。",
+      "highlight": "be valued as highly as...（同级比较）+ given...（鉴于，介词短语作原因），教育类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "vocational",
+        "phonetic": "/vəʊˈkeɪʃənl/",
+        "pos": "adj.",
+        "meaning": "职业的，技能的",
+        "emoji": "🛠️",
+        "collocations": "vocational training / vocational education",
+        "example": "Vocational training equips youths with practical skills.",
+        "exampleCn": "职业培训让年轻人掌握实用技能。",
+        "ielts": "教育/就业类高频：vocational vs academic",
+        "syn": "occupational, practical"
+      },
+      {
+        "word": "apprenticeship",
+        "phonetic": "/əˈprentɪʃɪp/",
+        "pos": "n.",
+        "meaning": "学徒制，实习培训",
+        "emoji": "🔧",
+        "collocations": "serve an apprenticeship / apprenticeship scheme",
+        "example": "Apprenticeships bridge the gap between school and work.",
+        "exampleCn": "学徒制弥合了学校与职场之间的鸿沟。",
+        "ielts": "教育/就业类：apprentice (n. 学徒)",
+        "syn": "traineeship"
+      },
+      {
+        "word": "competency",
+        "phonetic": "/ˈkɒmpɪtənsi/",
+        "pos": "n.",
+        "meaning": "能力，胜任力",
+        "emoji": "🧩",
+        "collocations": "core competency / competency-based learning",
+        "example": "Employers increasingly value digital competency.",
+        "exampleCn": "雇主愈发看重数字胜任力。",
+        "ielts": "教育/职场类：competent (adj.)",
+        "syn": "capability, proficiency"
+      },
+      {
+        "word": "retraining",
+        "phonetic": "/ˌriːˈtreɪnɪŋ/",
+        "pos": "n.",
+        "meaning": "再培训，转岗培训",
+        "emoji": "🔄",
+        "collocations": "worker retraining / retraining programmes",
+        "example": "Retraining helps displaced workers adapt to new industries.",
+        "exampleCn": "再培训帮助失业工人适应新产业。",
+        "ielts": "就业/科技类：reskilling / upskilling",
+        "syn": "reskilling"
+      },
+      {
+        "word": "upskilling",
+        "phonetic": "/ˈʌpskɪlɪŋ/",
+        "pos": "n.",
+        "meaning": "技能提升",
+        "emoji": "📈",
+        "collocations": "continuous upskilling / upskilling initiatives",
+        "example": "Lifelong upskilling is essential in an automated workplace.",
+        "exampleCn": "在自动化职场中，终身技能提升至关重要。",
+        "ielts": "就业/教育类：upskill (v.)",
+        "syn": "skill enhancement"
+      }
+    ]
+  },
+  {
+    "day": 21,
+    "slogan": "日积一词，厚积薄发 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 工作」话题，适配远程办公与零工经济类作文。",
+    "writing": {
+      "topic": "科技 · 工作",
+      "en": "Flexible remote work can improve work-life balance, though it may blur the boundary between office and home.",
+      "cn": "灵活的远程办公可改善工作与生活的平衡，但也可能模糊办公室与家庭的界限。",
+      "highlight": "can improve... though it may...（让步转折）+ blur the boundary（模糊界限），科技/职场类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "telecommute",
+        "phonetic": "/ˌtelɪkəˈmjuːt/",
+        "pos": "v. / n.",
+        "meaning": "远程办公",
+        "emoji": "🏠",
+        "collocations": "telecommute full-time / telecommuting policy",
+        "example": "Many employees now telecommute several days a week.",
+        "exampleCn": "许多员工如今每周有数天远程办公。",
+        "ielts": "科技/职场类：telecommuting (n.)",
+        "syn": "work remotely"
+      },
+      {
+        "word": "freelance",
+        "phonetic": "/ˈfriːlɑːns/",
+        "pos": "adj. / v.",
+        "meaning": "自由职业的",
+        "emoji": "🧑‍💻",
+        "collocations": "freelance work / freelance writer",
+        "example": "Digital platforms have made freelance work more accessible.",
+        "exampleCn": "数字平台让自由职业更易进入。",
+        "ielts": "经济/就业类：freelancer (n.)",
+        "syn": "self-employed"
+      },
+      {
+        "word": "outsourcing",
+        "phonetic": "/ˈaʊtsɔːsɪŋ/",
+        "pos": "n.",
+        "meaning": "外包",
+        "emoji": "🔗",
+        "collocations": "outsourcing services / offshore outsourcing",
+        "example": "Outsourcing can lower costs but may affect job security.",
+        "exampleCn": "外包可降低成本，却可能影响工作稳定性。",
+        "ielts": "经济/职场类：outsource (v.)",
+        "syn": "contracting out"
+      },
+      {
+        "word": "collaboration",
+        "phonetic": "/kəˌlæbəˈreɪʃn/",
+        "pos": "n.",
+        "meaning": "协作，合作",
+        "emoji": "🤝",
+        "collocations": "cross-team collaboration / online collaboration",
+        "example": "Cloud tools have simplified collaboration across borders.",
+        "exampleCn": "云端工具简化了跨国协作。",
+        "ielts": "科技/职场类：collaborate (v.)",
+        "syn": "cooperation, teamwork"
+      },
+      {
+        "word": "workflow",
+        "phonetic": "/ˈwɜːkfləʊ/",
+        "pos": "n.",
+        "meaning": "工作流程",
+        "emoji": "🔄",
+        "collocations": "streamline the workflow / automated workflow",
+        "example": "Automation streamlines repetitive steps in the workflow.",
+        "exampleCn": "自动化简化了工作流程中的重复环节。",
+        "ielts": "科技/职场类：streamline a workflow",
+        "syn": "process, procedure"
+      }
+    ]
+  },
+  {
+    "day": 22,
+    "slogan": "冬日蓄力，词汇常新 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 污染」话题，适配废弃物治理与塑料污染类作文。",
+    "writing": {
+      "topic": "环境 · 污染",
+      "en": "Biodegradable packaging, combined with effective recycling, would substantially reduce landfill waste.",
+      "cn": "可降解包装配合有效回收，将大幅减少填埋垃圾。",
+      "highlight": "combined with...（配合，过去分词短语作伴随）+ would reduce（虚拟/推测结果），环境类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "pollutant",
+        "phonetic": "/pəˈluːtənt/",
+        "pos": "n.",
+        "meaning": "污染物",
+        "emoji": "☁️",
+        "collocations": "air pollutant / industrial pollutants",
+        "example": "Vehicle exhaust is a major source of urban pollutants.",
+        "exampleCn": "汽车尾气是城市污染物的主要来源。",
+        "ielts": "环境类高频：pollutant emissions",
+        "syn": "contaminant"
+      },
+      {
+        "word": "landfill",
+        "phonetic": "/ˈlændfɪl/",
+        "pos": "n.",
+        "meaning": "垃圾填埋（场）",
+        "emoji": "🗑️",
+        "collocations": "landfill waste / landfill site",
+        "example": "Organic waste in landfills produces methane gas.",
+        "exampleCn": "填埋场中的有机垃圾会产生甲烷气体。",
+        "ielts": "环境类话题：reduce landfill waste",
+        "syn": "dump, refuse site"
+      },
+      {
+        "word": "microplastic",
+        "phonetic": "/ˈmaɪkrəʊplæstɪk/",
+        "pos": "n.",
+        "meaning": "微塑料",
+        "emoji": "🌊",
+        "collocations": "microplastic pollution / marine microplastics",
+        "example": "Microplastics have been detected in deep-sea marine life.",
+        "exampleCn": "深海生物体内已检出微塑料。",
+        "ielts": "环境类进阶词：plastic pollution 的具体化",
+        "syn": "plastic particles"
+      },
+      {
+        "word": "incineration",
+        "phonetic": "/ɪnˌsɪnəˈreɪʃn/",
+        "pos": "n.",
+        "meaning": "焚烧（垃圾处理）",
+        "emoji": "🔥",
+        "collocations": "waste incineration / incineration plant",
+        "example": "Incineration reduces waste volume but can release toxins.",
+        "exampleCn": "焚烧减少垃圾体积，却可能释放有毒物质。",
+        "ielts": "环境类话题：incinerate (v.) waste",
+        "syn": "burning, cremation"
+      },
+      {
+        "word": "biodegradable",
+        "phonetic": "/ˌbaɪəʊdɪˈɡreɪdəbl/",
+        "pos": "adj.",
+        "meaning": "可生物降解的",
+        "emoji": "🍂",
+        "collocations": "biodegradable packaging / biodegradable materials",
+        "example": "Biodegradable bags break down naturally within months.",
+        "exampleCn": "可降解袋数月内即可自然分解。",
+        "ielts": "环境类高频：biodegradable vs disposable",
+        "syn": "反义：non-biodegradable"
+      }
+    ]
+  },
+  {
+    "day": 23,
+    "slogan": "一词一境，稳步上岸 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 性别」话题，适配性别平等与职场公平类作文。",
+    "writing": {
+      "topic": "社会 · 性别",
+      "en": "Closing the gender pay gap requires not only legislation but also a shift in workplace culture.",
+      "cn": "缩小性别薪酬差距不仅需要立法，还需职场文化的转变。",
+      "highlight": "not only... but also...（不仅…而且…，递进）+ requires（主谓），社会类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "parity",
+        "phonetic": "/ˈpærəti/",
+        "pos": "n.",
+        "meaning": "平等，对等（尤指性别/薪酬）",
+        "emoji": "⚖️",
+        "collocations": "gender parity / pay parity",
+        "example": "Gender parity in leadership roles remains elusive.",
+        "exampleCn": "领导岗位中的性别平等仍难以实现。",
+        "ielts": "社会类进阶词：gender parity 替换 gender equality",
+        "syn": "equality, equivalence"
+      },
+      {
+        "word": "empowerment",
+        "phonetic": "/ɪmˈpaʊəmənt/",
+        "pos": "n.",
+        "meaning": "赋权，增强自主能力",
+        "emoji": "💪",
+        "collocations": "women's empowerment / economic empowerment",
+        "example": "Education is a powerful tool for the empowerment of women.",
+        "exampleCn": "教育是赋予女性力量的有力工具。",
+        "ielts": "社会/教育类：empower (v.) individuals",
+        "syn": "enablement, autonomy"
+      },
+      {
+        "word": "discrimination",
+        "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+        "pos": "n.",
+        "meaning": "歧视",
+        "emoji": "🚫",
+        "collocations": "gender discrimination / racial discrimination",
+        "example": "Strict laws should prohibit discrimination in hiring.",
+        "exampleCn": "应以严格法律禁止招聘中的歧视。",
+        "ielts": "社会类必备：discriminate (v.) against",
+        "syn": "prejudice, bias"
+      },
+      {
+        "word": "harassment",
+        "phonetic": "/ˈhærəsmənt/",
+        "pos": "n.",
+        "meaning": "骚扰",
+        "emoji": "⛔",
+        "collocations": "workplace harassment / sexual harassment",
+        "example": "Workplaces must take harassment complaints seriously.",
+        "exampleCn": "职场必须严肃对待骚扰投诉。",
+        "ielts": "社会/职场类：harass (v.)",
+        "syn": "intimidation, persecution"
+      },
+      {
+        "word": "quota",
+        "phonetic": "/ˈkwəʊtə/",
+        "pos": "n.",
+        "meaning": "配额，指标",
+        "emoji": "📊",
+        "collocations": "gender quota / quota system",
+        "example": "Some firms adopt gender quotas to promote diversity.",
+        "exampleCn": "部分企业采用性别配额以促进多元化。",
+        "ielts": "社会/政策类：quota system 争议论证",
+        "syn": "allocation, proportion"
+      }
+    ]
+  },
+  {
+    "day": 24,
+    "slogan": "词汇成山，考场自安 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 贫困」话题，适配减贫与收入分配类作文。",
+    "writing": {
+      "topic": "经济 · 贫困",
+      "en": "Sustained poverty reduction depends more on decent employment and education than on short-term aid.",
+      "cn": "持续减贫更多依赖体面就业与教育，而非短期援助。",
+      "highlight": "depend on A more than on B（比较依赖）+ decent employment，经济/社会类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "poverty",
+        "phonetic": "/ˈpɒvəti/",
+        "pos": "n.",
+        "meaning": "贫困",
+        "emoji": "🧌",
+        "collocations": "poverty alleviation / extreme poverty",
+        "example": "Education is widely seen as a route out of poverty.",
+        "exampleCn": "教育被广泛视为摆脱贫困的途径。",
+        "ielts": "社会/经济类高频：poverty alleviation / reduction",
+        "syn": "destitution｜反义：wealth"
+      },
+      {
+        "word": "subsistence",
+        "phonetic": "/səbˈsɪstəns/",
+        "pos": "n. / adj.",
+        "meaning": "生存；勉强维持生计的",
+        "emoji": "🌾",
+        "collocations": "subsistence farming / subsistence level",
+        "example": "Many rural families rely on subsistence agriculture.",
+        "exampleCn": "许多农村家庭依靠自给自足的农业维生。",
+        "ielts": "经济/社会类：subsistence-level income",
+        "syn": "survival, livelihood"
+      },
+      {
+        "word": "disparity",
+        "phonetic": "/dɪˈspærəti/",
+        "pos": "n.",
+        "meaning": "悬殊，差距",
+        "emoji": "📊",
+        "collocations": "income disparity / regional disparity",
+        "example": "The income disparity between urban and rural areas persists.",
+        "exampleCn": "城乡收入差距依然悬殊。",
+        "ielts": "社会/经济类：wealth / income disparity",
+        "syn": "gap, inequality"
+      },
+      {
+        "word": "welfare",
+        "phonetic": "/ˈwelfeə/",
+        "pos": "n.",
+        "meaning": "福利，社会保障",
+        "emoji": "🛡️",
+        "collocations": "social welfare / welfare system",
+        "example": "A robust welfare system protects the most vulnerable citizens.",
+        "exampleCn": "健全的福利体系保护最脆弱的公民。",
+        "ielts": "社会/政策类：welfare state / welfare benefits",
+        "syn": "social security, wellbeing"
+      },
+      {
+        "word": "unemployment",
+        "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+        "pos": "n.",
+        "meaning": "失业",
+        "emoji": "📉",
+        "collocations": "youth unemployment / unemployment rate",
+        "example": "Youth unemployment can fuel social unrest.",
+        "exampleCn": "青年失业可能引发社会动荡。",
+        "ielts": "经济/就业类高频：unemployment rate",
+        "syn": "joblessness｜反义：employment"
+      }
+    ]
+  },
+  {
+    "day": 25,
+    "slogan": "日练五词，下笔有神 ❄️",
+    "summary": "今日 5 词聚焦「城市 · 住房」话题，适配住房政策与城市居住类作文。",
+    "writing": {
+      "topic": "城市 · 住房",
+      "en": "Unless affordable housing is expanded, gentrification will continue to displace long-standing residents.",
+      "cn": "除非扩大保障性住房，否则士绅化将持续挤走原住居民。",
+      "highlight": "Unless...（除非）+ will continue to displace（将来后果），城市/社会类大作文条件+后果高分句型"
+    },
+    "words": [
+      {
+        "word": "tenancy",
+        "phonetic": "/ˈtenənsi/",
+        "pos": "n.",
+        "meaning": "租赁，租约",
+        "emoji": "📄",
+        "collocations": "secure tenancy / tenancy agreement",
+        "example": "Secure tenancy gives renters greater peace of mind.",
+        "exampleCn": "稳定的租约让租客更安心。",
+        "ielts": "城市/住房类：tenant (n. 租客)",
+        "syn": "lease, rental"
+      },
+      {
+        "word": "landlord",
+        "phonetic": "/ˈlændlɔːd/",
+        "pos": "n.",
+        "meaning": "房东，地主",
+        "emoji": "🔑",
+        "collocations": "private landlord / landlord-tenant relations",
+        "example": "Regulations should protect tenants from unfair landlord practices.",
+        "exampleCn": "法规应保护租客免受不公平的房东行为侵害。",
+        "ielts": "城市/住房类：rental market",
+        "syn": "property owner"
+      },
+      {
+        "word": "mortgage",
+        "phonetic": "/ˈmɔːɡɪdʒ/",
+        "pos": "n.",
+        "meaning": "按揭，抵押贷款",
+        "emoji": "🏦",
+        "collocations": "mortgage payments / take out a mortgage",
+        "example": "Rising interest rates make mortgages harder to afford.",
+        "exampleCn": "利率上升使按揭更难负担。",
+        "ielts": "经济/住房类：mortgage rates",
+        "syn": "home loan"
+      },
+      {
+        "word": "gentrification",
+        "phonetic": "/ˌdʒentrɪfɪˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "士绅化（旧区改造致原住民迁出）",
+        "emoji": "🏘️",
+        "collocations": "urban gentrification / gentrification pressures",
+        "example": "Gentrification often raises rents and displaces low-income residents.",
+        "exampleCn": "士绅化常推高租金并挤走低收入居民。",
+        "ielts": "城市/社会类进阶词：gentrify (v.)",
+        "syn": "urban renewal"
+      },
+      {
+        "word": "overcrowding",
+        "phonetic": "/ˌəʊvəˈkraʊdɪŋ/",
+        "pos": "n.",
+        "meaning": "过度拥挤",
+        "emoji": "🏢",
+        "collocations": "housing overcrowding / overcrowding in cities",
+        "example": "Overcrowding in urban housing harms residents' wellbeing.",
+        "exampleCn": "城市住房过度拥挤损害居民福祉。",
+        "ielts": "城市/健康类：overcrowded (adj.)",
+        "syn": "congestion｜反义：spacing"
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "slogan": "雪中蓄智，词句渐丰 ❄️",
+    "summary": "今日 5 词聚焦「健康 · 饮食」话题，适配食品政策与营养健康类作文。",
+    "writing": {
+      "topic": "健康 · 饮食",
+      "en": "Clearer food labelling would enable consumers to make informed choices about what they eat.",
+      "cn": "更清晰的食品标签能让消费者就饮食作出知情选择。",
+      "highlight": "enable sb to do sth（使某人能够做）+ informed choices（知情选择），健康/政策类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "calorie",
+        "phonetic": "/ˈkæləri/",
+        "pos": "n.",
+        "meaning": "卡路里，热量",
+        "emoji": "🔥",
+        "collocations": "calorie intake / calorie labelling",
+        "example": "Excess calorie intake is linked to weight gain.",
+        "exampleCn": "热量摄入过多与体重增加相关。",
+        "ielts": "健康类话题：calorie consumption",
+        "syn": "energy unit"
+      },
+      {
+        "word": "ingredient",
+        "phonetic": "/ɪnˈɡriːdiənt/",
+        "pos": "n.",
+        "meaning": "成分，配料",
+        "emoji": "🧾",
+        "collocations": "food ingredients / list of ingredients",
+        "example": "Consumers have a right to know the ingredients of packaged food.",
+        "exampleCn": "消费者有权知晓包装食品的配料。",
+        "ielts": "健康/消费类：active ingredient",
+        "syn": "component, constituent"
+      },
+      {
+        "word": "organic",
+        "phonetic": "/ɔːˈɡænɪk/",
+        "pos": "adj.",
+        "meaning": "有机的",
+        "emoji": "🥬",
+        "collocations": "organic food / organic farming",
+        "example": "Organic produce avoids synthetic pesticides.",
+        "exampleCn": "有机农产品不使用合成农药。",
+        "ielts": "健康/环境类：organic vs conventional farming",
+        "syn": "natural｜反义：synthetic"
+      },
+      {
+        "word": "portion",
+        "phonetic": "/ˈpɔːʃn/",
+        "pos": "n.",
+        "meaning": "一份，份量",
+        "emoji": "🍽️",
+        "collocations": "portion size / a generous portion",
+        "example": "Oversized restaurant portions encourage overeating.",
+        "exampleCn": "餐馆过大的份量助长过量进食。",
+        "ielts": "健康类话题：portion control",
+        "syn": "serving, helping"
+      },
+      {
+        "word": "deficiency",
+        "phonetic": "/dɪˈfɪʃnsi/",
+        "pos": "n.",
+        "meaning": "缺乏，不足（营养/缺陷）",
+        "emoji": "⚠️",
+        "collocations": "nutritional deficiency / vitamin deficiency",
+        "example": "Poor diets can lead to vitamin and mineral deficiencies.",
+        "exampleCn": "不良饮食会导致维生素与矿物质缺乏。",
+        "ielts": "健康类话题：deficient (adj.) in",
+        "syn": "lack, shortfall｜反义：sufficiency"
+      }
+    ]
+  },
+  {
+    "day": 27,
+    "slogan": "每天五词，功不唐捐 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 教育」话题，适配个性化学习与互动教学类作文。",
+    "writing": {
+      "topic": "科技 · 教育",
+      "en": "Personalised learning software can adapt to each student's pace, yet it cannot replace a caring teacher.",
+      "cn": "个性化学习软件可适配每位学生的节奏，却无法取代有温度的教师。",
+      "highlight": "can adapt to... yet it cannot replace...（能力+转折局限），科技/教育类大作文辩证高分句型"
+    },
+    "words": [
+      {
+        "word": "interactive",
+        "phonetic": "/ˌɪntərˈæktɪv/",
+        "pos": "adj.",
+        "meaning": "互动的",
+        "emoji": "🖱️",
+        "collocations": "interactive whiteboard / interactive content",
+        "example": "Interactive lessons hold students' attention more effectively.",
+        "exampleCn": "互动课堂更能吸引学生注意力。",
+        "ielts": "教育/科技类：interactive learning",
+        "syn": "engaging, participatory"
+      },
+      {
+        "word": "gamification",
+        "phonetic": "/ˌɡeɪmɪfɪˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "游戏化（教学/设计）",
+        "emoji": "🎮",
+        "collocations": "gamification in education / gamified learning",
+        "example": "Gamification can boost motivation in language learning.",
+        "exampleCn": "游戏化能提升语言学习动机。",
+        "ielts": "教育/科技类进阶词：gamify (v.)",
+        "syn": "game-based learning"
+      },
+      {
+        "word": "personalised",
+        "phonetic": "/ˈpɜːsənaɪzd/",
+        "pos": "adj.",
+        "meaning": "个性化的",
+        "emoji": "🎯",
+        "collocations": "personalised learning / personalised recommendations",
+        "example": "Personalised learning paths cater to different abilities.",
+        "exampleCn": "个性化学习路径适配不同能力水平。",
+        "ielts": "教育/科技类：personalise (v.)",
+        "syn": "tailored, customised"
+      },
+      {
+        "word": "multimedia",
+        "phonetic": "/ˌmʌltiˈmiːdiə/",
+        "pos": "n. / adj.",
+        "meaning": "多媒体",
+        "emoji": "🎬",
+        "collocations": "multimedia resources / multimedia presentations",
+        "example": "Multimedia materials make abstract concepts easier to grasp.",
+        "exampleCn": "多媒体材料让抽象概念更易理解。",
+        "ielts": "教育/科技类：multimedia teaching aids",
+        "syn": "audio-visual"
+      },
+      {
+        "word": "simulated",
+        "phonetic": "/ˈsɪmjuleɪtɪd/",
+        "pos": "adj.",
+        "meaning": "模拟的",
+        "emoji": "🧪",
+        "collocations": "simulated environment / simulated experiments",
+        "example": "Simulated labs let students practise experiments safely.",
+        "exampleCn": "模拟实验室让学生安全地进行实验练习。",
+        "ielts": "教育/科技类：simulate (v.) / simulation (n.)",
+        "syn": "virtual, imitated"
+      }
+    ]
+  },
+  {
+    "day": 28,
+    "slogan": "雪落知勤，词力渐深 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 能源」话题，适配清洁能源与电网建设类作文。",
+    "writing": {
+      "topic": "环境 · 能源",
+      "en": "A modernised power grid is indispensable for integrating intermittent solar and wind generation.",
+      "cn": "现代化电网对于消纳间歇性的太阳能与风能发电不可或缺。",
+      "highlight": "be indispensable for（对…不可或缺）+ integrating（动名词）+ 并列修饰，能源类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "photovoltaic",
+        "phonetic": "/ˌfəʊtəʊvɒlˈteɪɪk/",
+        "pos": "adj.",
+        "meaning": "光伏的",
+        "emoji": "☀️",
+        "collocations": "photovoltaic panels / photovoltaic cells",
+        "example": "Photovoltaic panels convert sunlight directly into electricity.",
+        "exampleCn": "光伏板将阳光直接转化为电能。",
+        "ielts": "能源类进阶词：solar photovoltaic (PV)",
+        "syn": "solar-electric"
+      },
+      {
+        "word": "turbine",
+        "phonetic": "/ˈtɜːbaɪn/",
+        "pos": "n.",
+        "meaning": "涡轮，汽轮机",
+        "emoji": "🌬️",
+        "collocations": "wind turbine / gas turbine",
+        "example": "Offshore wind turbines generate large amounts of clean power.",
+        "exampleCn": "海上风力涡轮机产生大量清洁能源。",
+        "ielts": "能源类话题：wind turbine farms",
+        "syn": "rotor, generator"
+      },
+      {
+        "word": "hydropower",
+        "phonetic": "/ˈhaɪdrəʊpaʊə/",
+        "pos": "n.",
+        "meaning": "水力发电",
+        "emoji": "💧",
+        "collocations": "hydropower station / hydropower potential",
+        "example": "Hydropower supplies a significant share of renewable electricity.",
+        "exampleCn": "水力发电提供了相当比例的可再生电力。",
+        "ielts": "能源类话题：hydroelectric (adj.) power",
+        "syn": "hydroelectricity"
+      },
+      {
+        "word": "geothermal",
+        "phonetic": "/ˌdʒiːəʊˈθɜːml/",
+        "pos": "adj.",
+        "meaning": "地热的",
+        "emoji": "🌋",
+        "collocations": "geothermal energy / geothermal heating",
+        "example": "Geothermal energy provides a steady baseload supply.",
+        "exampleCn": "地热能提供稳定的基础负荷供电。",
+        "ielts": "能源类进阶词：geothermal power plants",
+        "syn": "earth-heat"
+      },
+      {
+        "word": "grid",
+        "phonetic": "/ɡrɪd/",
+        "pos": "n.",
+        "meaning": "电网",
+        "emoji": "⚡",
+        "collocations": "power grid / smart grid / grid capacity",
+        "example": "Investment in the grid is needed to handle fluctuating supply.",
+        "exampleCn": "需投资电网以应对波动性供电。",
+        "ielts": "能源/基础设施类：national grid",
+        "syn": "network, distribution system"
+      }
+    ]
+  },
+  {
+    "day": 29,
+    "slogan": "背词不辍，静待花开 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 公益」话题，适配志愿服务与慈善捐赠类作文。",
+    "writing": {
+      "topic": "社会 · 公益",
+      "en": "Civic engagement strengthens communities far more than passive reliance on government provision.",
+      "cn": "公民参与对社区的强化作用，远胜于被动依赖政府供给。",
+      "highlight": "strengthens... far more than...（比较强调）+ passive reliance，社会类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "volunteerism",
+        "phonetic": "/ˌvɒlənˈtɪərɪzəm/",
+        "pos": "n.",
+        "meaning": "志愿服务精神",
+        "emoji": "🙌",
+        "collocations": "promote volunteerism / volunteerism rates",
+        "example": "Volunteerism is especially strong in tight-knit communities.",
+        "exampleCn": "志愿服务精神在关系紧密的社区尤为浓厚。",
+        "ielts": "社会类话题：volunteer (n./v.)",
+        "syn": "voluntary work"
+      },
+      {
+        "word": "philanthropy",
+        "phonetic": "/fɪˈlænθrəpi/",
+        "pos": "n.",
+        "meaning": "慈善，公益捐助",
+        "emoji": "💗",
+        "collocations": "corporate philanthropy / philanthropic giving",
+        "example": "Corporate philanthropy can support underfunded public services.",
+        "exampleCn": "企业慈善可资助资金不足的公共服务。",
+        "ielts": "社会/经济类进阶词：philanthropic (adj.)",
+        "syn": "charity, beneficence"
+      },
+      {
+        "word": "charity",
+        "phonetic": "/ˈtʃærəti/",
+        "pos": "n.",
+        "meaning": "慈善（机构/行为）",
+        "emoji": "🎁",
+        "collocations": "charity organisation / donate to charity",
+        "example": "Local charities provide essential aid to the homeless.",
+        "exampleCn": "地方慈善机构为无家可归者提供必要救助。",
+        "ielts": "社会类高频：charitable (adj.) donations",
+        "syn": "nonprofit, philanthropy"
+      },
+      {
+        "word": "donation",
+        "phonetic": "/dəʊˈneɪʃn/",
+        "pos": "n.",
+        "meaning": "捐赠",
+        "emoji": "🪙",
+        "collocations": "make a donation / blood donation",
+        "example": "Small regular donations can sustain community projects.",
+        "exampleCn": "小额定期捐助可维系社区项目。",
+        "ielts": "社会类话题：donate (v.) to a cause",
+        "syn": "contribution, gift"
+      },
+      {
+        "word": "civic",
+        "phonetic": "/ˈsɪvɪk/",
+        "pos": "adj.",
+        "meaning": "公民的，市政的",
+        "emoji": "🏛️",
+        "collocations": "civic duty / civic engagement / civic participation",
+        "example": "Voting is a fundamental civic responsibility.",
+        "exampleCn": "投票是基本的公民责任。",
+        "ielts": "社会/政治类高频：civic participation",
+        "syn": "citizen, municipal"
+      }
+    ]
+  },
+  {
+    "day": 30,
+    "slogan": "词积千日，下笔千言 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 创业」话题，适配创新创业与商业模式类作文。",
+    "writing": {
+      "topic": "经济 · 创业",
+      "en": "Entrepreneurship thrives where access to capital is combined with a tolerant attitude towards failure.",
+      "cn": "在资本获取便利且对失败持宽容态度的地方，创业精神得以蓬勃生长。",
+      "highlight": "thrives where...（在…蓬勃发展）+ is combined with（结合），经济类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "entrepreneurship",
+        "phonetic": "/ˌɒntrəprəˈnɜːʃɪp/",
+        "pos": "n.",
+        "meaning": "创业精神，企业家才能",
+        "emoji": "🚀",
+        "collocations": "foster entrepreneurship / entrepreneurship education",
+        "example": "Universities increasingly encourage entrepreneurship among students.",
+        "exampleCn": "高校愈发鼓励学生创新创业。",
+        "ielts": "经济/教育类：entrepreneur (n.)",
+        "syn": "enterprise, business acumen"
+      },
+      {
+        "word": "startup",
+        "phonetic": "/ˈstɑːtʌp/",
+        "pos": "n.",
+        "meaning": "初创企业",
+        "emoji": "💡",
+        "collocations": "tech startup / startup funding",
+        "example": "Tech startups often drive rapid job creation.",
+        "exampleCn": "科技初创企业常带动快速就业增长。",
+        "ielts": "经济/科技类：startup ecosystem",
+        "syn": "new venture"
+      },
+      {
+        "word": "venture",
+        "phonetic": "/ˈventʃə/",
+        "pos": "n. / v.",
+        "meaning": "冒险事业；冒险去做",
+        "emoji": "🎲",
+        "collocations": "joint venture / business venture",
+        "example": "Cross-border ventures carry both opportunity and risk.",
+        "exampleCn": "跨境合资事业兼具机遇与风险。",
+        "ielts": "经济/商业类：venture capital（风投）",
+        "syn": "enterprise, undertaking"
+      },
+      {
+        "word": "capital",
+        "phonetic": "/ˈkæpɪtl/",
+        "pos": "n.",
+        "meaning": "资本，资金",
+        "emoji": "💰",
+        "collocations": "access to capital / venture capital / human capital",
+        "example": "Small firms often struggle to secure start-up capital.",
+        "exampleCn": "小企业往往难以获得启动资金。",
+        "ielts": "经济类高频：human capital / financial capital",
+        "syn": "funds, investment"
+      },
+      {
+        "word": "scalable",
+        "phonetic": "/ˈskeɪləbl/",
+        "pos": "adj.",
+        "meaning": "可扩展的，可规模化的",
+        "emoji": "📈",
+        "collocations": "scalable business model / scalable solution",
+        "example": "Digital products are easier to scale than physical ones.",
+        "exampleCn": "数字产品比实体产品更易规模化。",
+        "ielts": "经济/科技类进阶词：scale (v.) a business",
+        "syn": "expandable"
+      }
+    ]
+  },
+  {
+    "day": 31,
+    "slogan": "日读五词，文思泉涌 ❄️",
+    "summary": "今日 5 词聚焦「教育 · 阅读」话题，适配语言学习与批判性思维类作文。",
+    "writing": {
+      "topic": "教育 · 阅读",
+      "en": "Reading widely not only expands vocabulary but also cultivates the ability to think critically.",
+      "cn": "广泛阅读不仅扩充词汇，也培养批判性思考能力。",
+      "highlight": "not only... but also...（递进）+ 动名词并列主语，教育类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "comprehension",
+        "phonetic": "/ˌkɒmprɪˈhenʃn/",
+        "pos": "n.",
+        "meaning": "理解力，阅读理解",
+        "emoji": "📖",
+        "collocations": "reading comprehension / listening comprehension",
+        "example": "Active reading improves comprehension and retention.",
+        "exampleCn": "主动阅读提升理解力与记忆保持。",
+        "ielts": "教育/语言类：comprehend (v.)",
+        "syn": "understanding, grasp"
+      },
+      {
+        "word": "vocabulary",
+        "phonetic": "/vəˈkæbjələri/",
+        "pos": "n.",
+        "meaning": "词汇，词汇量",
+        "emoji": "📚",
+        "collocations": "expand vocabulary / academic vocabulary",
+        "example": "A rich vocabulary allows more precise academic writing.",
+        "exampleCn": "丰富的词汇量使学术写作更精准。",
+        "ielts": "语言学习类：vocabulary acquisition",
+        "syn": "lexicon, word stock"
+      },
+      {
+        "word": "fluency",
+        "phonetic": "/ˈfluːənsi/",
+        "pos": "n.",
+        "meaning": "流利，流畅",
+        "emoji": "🗣️",
+        "collocations": "language fluency / speaking fluency",
+        "example": "Regular conversation practice builds speaking fluency.",
+        "exampleCn": "规律的对话练习培养口语流利度。",
+        "ielts": "语言类高频：fluent (adj.) / accuracy 对照",
+        "syn": "smoothness｜反义：hesitation"
+      },
+      {
+        "word": "annotate",
+        "phonetic": "/ˈænəteɪt/",
+        "pos": "v.",
+        "meaning": "加批注，注解",
+        "emoji": "✏️",
+        "collocations": "annotate a text / annotated bibliography",
+        "example": "Students should annotate key arguments while reading.",
+        "exampleCn": "阅读时学生应给关键论点作批注。",
+        "ielts": "教育/学习类：annotation (n.)",
+        "syn": "comment, gloss"
+      },
+      {
+        "word": "critique",
+        "phonetic": "/krɪˈtiːk/",
+        "pos": "v. / n.",
+        "meaning": "批判性分析，评论",
+        "emoji": "🔎",
+        "collocations": "critique an argument / critical thinking",
+        "example": "Learners should critique sources rather than accept them blindly.",
+        "exampleCn": "学习者应批判性审视资料，而非盲从。",
+        "ielts": "教育/学术类：critical (adj.) analysis",
+        "syn": "evaluate, review"
+      }
+    ]
+  },
+  {
+    "day": 32,
+    "slogan": "雪夜勤学，词句渐熟 ❄️",
+    "summary": "今日 5 词聚焦「科技 · 安全」话题，适配网络安全与数据保护类作文。",
+    "writing": {
+      "topic": "科技 · 安全",
+      "en": "Strong encryption protects user data, but it also complicates law enforcement's access to evidence.",
+      "cn": "强加密保护用户数据，但也使执法机关获取证据变得复杂。",
+      "highlight": "but it also complicates...（转折+并列局限）+ access to evidence，科技/安全类大作文辩证高分句型"
+    },
+    "words": [
+      {
+        "word": "phishing",
+        "phonetic": "/ˈfɪʃɪŋ/",
+        "pos": "n.",
+        "meaning": "网络钓鱼（诈骗）",
+        "emoji": "🎣",
+        "collocations": "phishing email / phishing attack",
+        "example": "Phishing emails trick users into revealing passwords.",
+        "exampleCn": "钓鱼邮件诱骗用户泄露密码。",
+        "ielts": "科技/安全类：phishing scams",
+        "syn": "social engineering"
+      },
+      {
+        "word": "malware",
+        "phonetic": "/ˈmælweə/",
+        "pos": "n.",
+        "meaning": "恶意软件",
+        "emoji": "🦠",
+        "collocations": "malware attack / install malware",
+        "example": "Outdated software is vulnerable to malware infections.",
+        "exampleCn": "过时软件易受恶意软件感染。",
+        "ielts": "科技/安全类：malicious (adj.) software",
+        "syn": "malicious software"
+      },
+      {
+        "word": "encryption",
+        "phonetic": "/ɪnˈkrɪpʃn/",
+        "pos": "n.",
+        "meaning": "加密",
+        "emoji": "🔐",
+        "collocations": "end-to-end encryption / data encryption",
+        "example": "End-to-end encryption secures private messages.",
+        "exampleCn": "端到端加密保障私密消息安全。",
+        "ielts": "科技/安全类：encrypt (v.) / decrypt",
+        "syn": "encoding｜反义：decryption"
+      },
+      {
+        "word": "vulnerability",
+        "phonetic": "/ˌvʌlnərəˈbɪləti/",
+        "pos": "n.",
+        "meaning": "漏洞；脆弱性",
+        "emoji": "🕳️",
+        "collocations": "security vulnerability / software vulnerability",
+        "example": "Regular updates patch known security vulnerabilities.",
+        "exampleCn": "定期更新可修补已知安全漏洞。",
+        "ielts": "科技/社会类：vulnerable (adj.) groups",
+        "syn": "weakness, exposure"
+      },
+      {
+        "word": "breach",
+        "phonetic": "/briːtʃ/",
+        "pos": "n. / v.",
+        "meaning": "（数据）泄露；违反",
+        "emoji": "🚨",
+        "collocations": "data breach / breach of contract",
+        "example": "A major data breach exposed millions of user accounts.",
+        "exampleCn": "一起重大数据泄露暴露了数百万用户账号。",
+        "ielts": "科技/安全类：data breach / breach of privacy",
+        "syn": "leak, violation"
+      }
+    ]
+  },
+  {
+    "day": 33,
+    "slogan": "日积月累，稳步登峰 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 海洋」话题，适配海洋保护与可持续渔业类作文。",
+    "writing": {
+      "topic": "环境 · 海洋",
+      "en": "Marine ecosystems will recover only if overfishing and plastic dumping are curbed at their source.",
+      "cn": "只有从源头遏制过度捕捞与塑料倾倒，海洋生态系统才会恢复。",
+      "highlight": "only if...（只有…才，条件倒装潜势）+ at their source（从源头），环境类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "coral",
+        "phonetic": "/ˈkɒrəl/",
+        "pos": "n.",
+        "meaning": "珊瑚",
+        "emoji": "🪸",
+        "collocations": "coral reef / coral bleaching",
+        "example": "Rising sea temperatures cause widespread coral bleaching.",
+        "exampleCn": "海水升温导致大范围珊瑚白化。",
+        "ielts": "环境类话题：coral reef ecosystems",
+        "syn": "reef formation"
+      },
+      {
+        "word": "overfishing",
+        "phonetic": "/ˌəʊvəˈfɪʃɪŋ/",
+        "pos": "n.",
+        "meaning": "过度捕捞",
+        "emoji": "🎣",
+        "collocations": "combat overfishing / overfishing quotas",
+        "example": "Overfishing has depleted several commercial fish stocks.",
+        "exampleCn": "过度捕捞使数种商业鱼类资源枯竭。",
+        "ielts": "环境/资源类：fish stocks / sustainable fishing",
+        "syn": "excessive fishing"
+      },
+      {
+        "word": "estuary",
+        "phonetic": "/ˈestʃuəri/",
+        "pos": "n.",
+        "meaning": "河口，入海口",
+        "emoji": "🏞️",
+        "collocations": "river estuary / estuary habitat",
+        "example": "Estuaries serve as nurseries for many marine species.",
+        "exampleCn": "河口是众多海洋物种的育苗场。",
+        "ielts": "环境类进阶词：coastal / estuarine habitats",
+        "syn": "mouth, inlet"
+      },
+      {
+        "word": "ecosystem",
+        "phonetic": "/ˈiːkəʊsɪstəm/",
+        "pos": "n.",
+        "meaning": "生态系统",
+        "emoji": "🌿",
+        "collocations": "marine ecosystem / fragile ecosystem",
+        "example": "Every species plays a role in maintaining the ecosystem.",
+        "exampleCn": "每一物种在维持生态系统中都扮演角色。",
+        "ielts": "环境类高频：ecosystem balance / services",
+        "syn": "habitat, biosphere"
+      },
+      {
+        "word": "marine",
+        "phonetic": "/məˈriːn/",
+        "pos": "adj.",
+        "meaning": "海洋的",
+        "emoji": "🌊",
+        "collocations": "marine life / marine conservation",
+        "example": "Marine protected areas help replenish fish populations.",
+        "exampleCn": "海洋保护区有助于补充鱼类种群。",
+        "ielts": "环境类必备：marine biodiversity / pollution",
+        "syn": "oceanic, maritime"
+      }
+    ]
+  },
+  {
+    "day": 34,
+    "slogan": "词汇有恒，写作有功 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 代际」话题，适配代际关系与老龄化照护类作文。",
+    "writing": {
+      "topic": "社会 · 代际",
+      "en": "Intergenerational programmes that pair youths with the elderly can ease loneliness on both sides.",
+      "cn": "让年轻人与老年人结对的代际项目可缓解双方的孤独感。",
+      "highlight": "that 引导定语从句 + pair A with B（使结对）+ can ease（结果），社会类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "generational",
+        "phonetic": "/ˌdʒenəˈreɪʃənl/",
+        "pos": "adj.",
+        "meaning": "代际的，一代人的",
+        "emoji": "👨‍👩‍👧‍👦",
+        "collocations": "generational gap / generational divide",
+        "example": "Technology often widens the generational divide.",
+        "exampleCn": "科技常扩大代际鸿沟。",
+        "ielts": "社会类话题：generational gap / differences",
+        "syn": "age-related"
+      },
+      {
+        "word": "mentor",
+        "phonetic": "/ˈmentɔː/",
+        "pos": "n. / v.",
+        "meaning": "导师；指导",
+        "emoji": "🧭",
+        "collocations": "mentor a young person / mentor programme",
+        "example": "Experienced workers can mentor new employees.",
+        "exampleCn": "资深员工可指导新员工。",
+        "ielts": "教育/职场类：mentorship (n.)",
+        "syn": "guide, adviser"
+      },
+      {
+        "word": "adolescent",
+        "phonetic": "/ˌædəˈlesnt/",
+        "pos": "n. / adj.",
+        "meaning": "青少年（的）",
+        "emoji": "🧑",
+        "collocations": "adolescent development / adolescent health",
+        "example": "Adolescents are especially susceptible to peer pressure.",
+        "exampleCn": "青少年尤其容易受到同伴压力影响。",
+        "ielts": "社会/教育类：adolescence (n.) 更正式",
+        "syn": "teenager, youth"
+      },
+      {
+        "word": "guardian",
+        "phonetic": "/ˈɡɑːdiən/",
+        "pos": "n.",
+        "meaning": "监护人，守护者",
+        "emoji": "🛡️",
+        "collocations": "legal guardian / guardian angel",
+        "example": "Schools act as guardians of pupils' wellbeing.",
+        "exampleCn": "学校充当学生福祉的守护者。",
+        "ielts": "社会/法律类：guardianship (n.)",
+        "syn": "custodian, protector"
+      },
+      {
+        "word": "nostalgia",
+        "phonetic": "/nɒˈstældʒə/",
+        "pos": "n.",
+        "meaning": "怀旧，思乡",
+        "emoji": "📻",
+        "collocations": "a sense of nostalgia / nostalgic memories",
+        "example": "Old photographs often evoke a sense of nostalgia.",
+        "exampleCn": "旧照片常唤起怀旧之情。",
+        "ielts": "社会/文化类进阶词：nostalgic (adj.)",
+        "syn": "reminiscence, longing"
+      }
+    ]
+  },
+  {
+    "day": 35,
+    "slogan": "雪天蓄力，词句双收 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 零售」话题，适配消费习惯与商业模式类作文。",
+    "writing": {
+      "topic": "经济 · 零售",
+      "en": "Thrift and mindful spending often serve households better than the pursuit of fleeting luxury.",
+      "cn": "对多数家庭而言，节俭与理性消费往往胜过追逐转瞬即逝的奢侈。",
+      "highlight": "A often serve... better than B（比较）+ the pursuit of（追求），经济/消费类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "luxury",
+        "phonetic": "/ˈlʌkʃəri/",
+        "pos": "n. / adj.",
+        "meaning": "奢侈品；奢华的",
+        "emoji": "💎",
+        "collocations": "luxury goods / luxury brands",
+        "example": "Luxury spending tends to rise during economic booms.",
+        "exampleCn": "经济繁荣期奢侈品消费往往上升。",
+        "ielts": "经济/消费类：luxury vs necessity",
+        "syn": "opulence｜反义：necessity"
+      },
+      {
+        "word": "thrift",
+        "phonetic": "/θrɪft/",
+        "pos": "n.",
+        "meaning": "节俭",
+        "emoji": "🪙",
+        "collocations": "practise thrift / thrift and saving",
+        "example": "Thrift helps households build a financial cushion.",
+        "exampleCn": "节俭有助于家庭建立财务缓冲。",
+        "ielts": "经济/消费类进阶词：thrifty (adj.)",
+        "syn": "frugality, economy"
+      },
+      {
+        "word": "wholesale",
+        "phonetic": "/ˈhəʊlseɪl/",
+        "pos": "n. / adj.",
+        "meaning": "批发（的）",
+        "emoji": "📦",
+        "collocations": "wholesale prices / wholesale trade",
+        "example": "Buying in bulk at wholesale lowers unit costs.",
+        "exampleCn": "以批发价批量采购可降低单位成本。",
+        "ielts": "经济/商业类：wholesale vs retail",
+        "syn": "反义：retail"
+      },
+      {
+        "word": "retail",
+        "phonetic": "/ˈriːteɪl/",
+        "pos": "n. / adj.",
+        "meaning": "零售（的）",
+        "emoji": "🏬",
+        "collocations": "retail sector / retail prices / online retail",
+        "example": "Online retail has reshaped traditional shopping habits.",
+        "exampleCn": "线上零售重塑了传统购物习惯。",
+        "ielts": "经济/商业类：retailer (n.)",
+        "syn": "反义：wholesale"
+      },
+      {
+        "word": "impulse",
+        "phonetic": "/ˈɪmpʌls/",
+        "pos": "n.",
+        "meaning": "冲动（购买）",
+        "emoji": "🛒",
+        "collocations": "impulse buying / on impulse",
+        "example": "Discount displays encourage impulse purchases.",
+        "exampleCn": "折扣陈列助长冲动消费。",
+        "ielts": "经济/消费类：impulse buying",
+        "syn": "urge, spur"
+      }
+    ]
+  },
+  {
+    "day": 36,
+    "slogan": "日积五词，元气满满 ❄️",
+    "summary": "今日 5 词聚焦「健康 · 运动」话题，适配体育锻炼与公共健康类作文。",
+    "writing": {
+      "topic": "健康 · 运动",
+      "en": "Regular aerobic exercise lowers the risk of chronic illness more reliably than occasional intense workouts.",
+      "cn": "规律的有氧运动比偶尔的高强度锻炼更可靠地降低慢性病风险。",
+      "highlight": "more reliably than...（比较状语）+ 动名词并列主语，健康类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "aerobic",
+        "phonetic": "/eəˈrəʊbɪk/",
+        "pos": "adj.",
+        "meaning": "有氧的",
+        "emoji": "🏃",
+        "collocations": "aerobic exercise / aerobic capacity",
+        "example": "Brisk walking is a simple form of aerobic exercise.",
+        "exampleCn": "快走是一种简单的有氧运动。",
+        "ielts": "健康类话题：aerobic vs anaerobic",
+        "syn": "反义：anaerobic"
+      },
+      {
+        "word": "stamina",
+        "phonetic": "/ˈstæmɪnə/",
+        "pos": "n.",
+        "meaning": "耐力，体力",
+        "emoji": "💪",
+        "collocations": "build stamina / physical stamina",
+        "example": "Regular training gradually increases stamina.",
+        "exampleCn": "规律训练可逐步增强耐力。",
+        "ielts": "健康/运动类：endurance 近义替换",
+        "syn": "endurance, vitality"
+      },
+      {
+        "word": "posture",
+        "phonetic": "/ˈpɒstʃə/",
+        "pos": "n.",
+        "meaning": "姿势，体态",
+        "emoji": "🧍",
+        "collocations": "good posture / poor posture",
+        "example": "Long hours at a desk can damage posture.",
+        "exampleCn": "长时间伏案会损害体态。",
+        "ielts": "健康/职场类：sitting posture",
+        "syn": "stance, bearing"
+      },
+      {
+        "word": "flexibility",
+        "phonetic": "/ˌfleksəˈbɪləti/",
+        "pos": "n.",
+        "meaning": "柔韧性；灵活性",
+        "emoji": "🤸",
+        "collocations": "muscular flexibility / work flexibility",
+        "example": "Stretching improves joint flexibility and mobility.",
+        "exampleCn": "拉伸改善关节柔韧性与活动度。",
+        "ielts": "健康/职场类一词多义：flexible (adj.)",
+        "syn": "suppleness, adaptability"
+      },
+      {
+        "word": "physiotherapy",
+        "phonetic": "/ˌfɪziəʊˈθerəpi/",
+        "pos": "n.",
+        "meaning": "物理治疗，理疗",
+        "emoji": "🩹",
+        "collocations": "physiotherapy sessions / receive physiotherapy",
+        "example": "Physiotherapy aids recovery after sports injuries.",
+        "exampleCn": "理疗有助于运动损伤后的康复。",
+        "ielts": "健康类进阶词：physiotherapist (n.)",
+        "syn": "physical therapy"
+      }
+    ]
+  },
+  {
+    "day": 37,
+    "slogan": "雪落词成，落笔有据 ❄️",
+    "summary": "今日 5 词聚焦「教育 · 测评」话题，适配考试评价与反馈机制类作文。",
+    "writing": {
+      "topic": "教育 · 测评",
+      "en": "Timely feedback helps learners correct errors far sooner than a single end-of-term grade.",
+      "cn": "及时反馈比单一的期末成绩更能帮助学习者尽早纠错。",
+      "highlight": "helps sb do sth + far sooner than...（比较强调），教育类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "grading",
+        "phonetic": "/ˈɡreɪdɪŋ/",
+        "pos": "n.",
+        "meaning": "评分，打分",
+        "emoji": "📝",
+        "collocations": "grading criteria / grading system",
+        "example": "Transparent grading criteria reduce student anxiety.",
+        "exampleCn": "透明的评分标准减轻学生焦虑。",
+        "ielts": "教育类话题：marking / grading",
+        "syn": "marking, scoring"
+      },
+      {
+        "word": "feedback",
+        "phonetic": "/ˈfiːdbæk/",
+        "pos": "n.",
+        "meaning": "反馈",
+        "emoji": "💬",
+        "collocations": "constructive feedback / timely feedback",
+        "example": "Constructive feedback motivates students to improve.",
+        "exampleCn": "建设性反馈激励学生进步。",
+        "ielts": "教育/职场类高频：give / receive feedback",
+        "syn": "response, evaluation"
+      },
+      {
+        "word": "rubric",
+        "phonetic": "/ˈruːbrɪk/",
+        "pos": "n.",
+        "meaning": "评分细则，评价量规",
+        "emoji": "📋",
+        "collocations": "assessment rubric / grading rubric",
+        "example": "A clear rubric makes essay marking more consistent.",
+        "exampleCn": "清晰的评分细则让作文批改更一致。",
+        "ielts": "教育/测评类进阶词：assessment criteria",
+        "syn": "marking scheme, criteria"
+      },
+      {
+        "word": "aptitude",
+        "phonetic": "/ˈæptɪtjuːd/",
+        "pos": "n.",
+        "meaning": "天赋，资质",
+        "emoji": "🌟",
+        "collocations": "natural aptitude / aptitude test",
+        "example": "Students have different aptitudes for languages and maths.",
+        "exampleCn": "学生在语言与数学上各有天赋。",
+        "ielts": "教育类话题：aptitude vs achievement",
+        "syn": "talent, inclination"
+      },
+      {
+        "word": "benchmark",
+        "phonetic": "/ˈbentʃmɑːk/",
+        "pos": "n. / v.",
+        "meaning": "基准，标杆",
+        "emoji": "📏",
+        "collocations": "performance benchmark / benchmark standards",
+        "example": "Standardised tests provide a benchmark for school performance.",
+        "exampleCn": "标准化考试为学校表现提供基准。",
+        "ielts": "教育/经济类：benchmark against",
+        "syn": "standard, yardstick"
+      }
+    ]
+  },
+  {
+    "day": 38,
+    "slogan": "词句渐熟，考场从容 ❄️",
+    "summary": "今日 5 词聚焦「科技 · AI 治理」话题，适配人工智能监管与伦理类作文。",
+    "writing": {
+      "topic": "科技 · AI 治理",
+      "en": "Clear regulation of generative AI is needed to curb misinformation without stifling innovation.",
+      "cn": "需要对生成式人工智能实施清晰监管，以遏制虚假信息而不扼杀创新。",
+      "highlight": "is needed to... + without...（伴随否定）+ curb vs stifling 用词对照，科技/政策类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "deepfake",
+        "phonetic": "/ˈdiːpfeɪk/",
+        "pos": "n.",
+        "meaning": "深度伪造（影像）",
+        "emoji": "🎭",
+        "collocations": "deepfake video / deepfake technology",
+        "example": "Deepfake videos can spread false information rapidly.",
+        "exampleCn": "深度伪造视频可迅速传播虚假信息。",
+        "ielts": "科技/社会类进阶词：synthetic media",
+        "syn": "synthetic media"
+      },
+      {
+        "word": "hallucination",
+        "phonetic": "/ˌhælʊˈsɪneɪʃn/",
+        "pos": "n.",
+        "meaning": "（AI）幻觉，虚构内容",
+        "emoji": "🌀",
+        "collocations": "AI hallucination / factual hallucination",
+        "example": "Users should verify facts because AI can produce hallucinations.",
+        "exampleCn": "用户应核实事实，因 AI 可能生成虚构内容。",
+        "ielts": "科技类进阶词：fabricate (v.) information",
+        "syn": "fabrication, confabulation"
+      },
+      {
+        "word": "consent",
+        "phonetic": "/kənˈsent/",
+        "pos": "n. / v.",
+        "meaning": "同意，授权",
+        "emoji": "✅",
+        "collocations": "informed consent / obtain consent",
+        "example": "Informed consent is required before using personal data.",
+        "exampleCn": "使用个人数据前须取得知情同意。",
+        "ielts": "科技/伦理类：consent to (v.)",
+        "syn": "approval, agreement"
+      },
+      {
+        "word": "governance",
+        "phonetic": "/ˈɡʌvənəns/",
+        "pos": "n.",
+        "meaning": "治理，管理机制",
+        "emoji": "🏛️",
+        "collocations": "AI governance / data governance",
+        "example": "Effective AI governance balances safety and progress.",
+        "exampleCn": "有效的 AI 治理平衡安全与进步。",
+        "ielts": "科技/政治类高频：regulatory governance",
+        "syn": "regulation, oversight"
+      },
+      {
+        "word": "regulator",
+        "phonetic": "/ˈreɡjuleɪtə/",
+        "pos": "n.",
+        "meaning": "监管机构，监管者",
+        "emoji": "⚖️",
+        "collocations": "independent regulator / regulator oversight",
+        "example": "An independent regulator should audit high-risk algorithms.",
+        "exampleCn": "独立监管机构应审计高风险算法。",
+        "ielts": "科技/经济类：regulate (v.) / regulatory (adj.)",
+        "syn": "oversight body, watchdog"
+      }
+    ]
+  },
+  {
+    "day": 39,
+    "slogan": "日拱一卒，词汇成峰 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 文化」话题，适配多元文化与移民融合类作文。",
+    "writing": {
+      "topic": "社会 · 文化",
+      "en": "A pluralistic society thrives when minority traditions are preserved rather than erased.",
+      "cn": "当少数群体传统得以保存而非被抹去时，多元社会方能蓬勃。",
+      "highlight": "thrives when...（在…下兴盛）+ rather than（而非，对比），社会/文化类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "multicultural",
+        "phonetic": "/ˌmʌltiˈkʌltʃərəl/",
+        "pos": "adj.",
+        "meaning": "多元文化的",
+        "emoji": "🌍",
+        "collocations": "multicultural society / multicultural education",
+        "example": "Multicultural cities benefit from a variety of perspectives.",
+        "exampleCn": "多元文化城市受益于多样的视角。",
+        "ielts": "社会/文化类高频：multiculturalism (n.)",
+        "syn": "culturally diverse"
+      },
+      {
+        "word": "pluralism",
+        "phonetic": "/ˈplʊərəlɪzəm/",
+        "pos": "n.",
+        "meaning": "多元并存，多元主义",
+        "emoji": "🧩",
+        "collocations": "cultural pluralism / religious pluralism",
+        "example": "Pluralism allows different faiths to coexist peacefully.",
+        "exampleCn": "多元主义让不同信仰和平共存。",
+        "ielts": "社会/文化类进阶词：pluralistic (adj.)",
+        "syn": "diversity, multiplicity"
+      },
+      {
+        "word": "appropriation",
+        "phonetic": "/əˌprəʊpriˈeɪʃn/",
+        "pos": "n.",
+        "meaning": "（文化）挪用，侵占",
+        "emoji": "⚠️",
+        "collocations": "cultural appropriation / budget appropriation",
+        "example": "Cultural appropriation sparks debate in the fashion industry.",
+        "exampleCn": "文化挪用引发时尚界争议。",
+        "ielts": "文化类进阶词：appropriate (v.)",
+        "syn": "misappropriation, adoption"
+      },
+      {
+        "word": "diaspora",
+        "phonetic": "/daɪˈæspərə/",
+        "pos": "n.",
+        "meaning": "散居群体，侨民",
+        "emoji": "🧳",
+        "collocations": "the diaspora community / diaspora ties",
+        "example": "The diaspora maintains strong cultural ties to its homeland.",
+        "exampleCn": "侨民群体与故土保持紧密文化联系。",
+        "ielts": "社会/移民类进阶词：diasporic (adj.)",
+        "syn": "expatriate community"
+      },
+      {
+        "word": "indigenous",
+        "phonetic": "/ɪnˈdɪdʒənəs/",
+        "pos": "adj.",
+        "meaning": "本土的，原生的",
+        "emoji": "🪶",
+        "collocations": "indigenous peoples / indigenous knowledge",
+        "example": "Indigenous languages deserve protection and revival.",
+        "exampleCn": "原住民语言值得保护与复兴。",
+        "ielts": "文化/环境类：indigenous communities",
+        "syn": "native, aboriginal"
+      }
+    ]
+  },
+  {
+    "day": 40,
+    "slogan": "雪中积词，春日生花 ❄️",
+    "summary": "今日 5 词聚焦「环境 · 土地」话题，适配土壤保护与农业可持续类作文。",
+    "writing": {
+      "topic": "环境 · 土地",
+      "en": "Sustainable farming practices can curb soil erosion while preserving long-term fertility.",
+      "cn": "可持续耕作方式能遏制水土流失，同时保持长期肥力。",
+      "highlight": "can curb... while preserving...（伴随结果）+ 并列动名词，环境/农业类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "soil",
+        "phonetic": "/sɔɪl/",
+        "pos": "n.",
+        "meaning": "土壤",
+        "emoji": "🟤",
+        "collocations": "soil fertility / soil degradation",
+        "example": "Healthy soil is the foundation of food security.",
+        "exampleCn": "健康土壤是粮食安全的基础。",
+        "ielts": "环境/农业类：soil erosion / quality",
+        "syn": "earth, ground"
+      },
+      {
+        "word": "erosion",
+        "phonetic": "/ɪˈrəʊʒn/",
+        "pos": "n.",
+        "meaning": "侵蚀，水土流失",
+        "emoji": "🏔️",
+        "collocations": "soil erosion / coastal erosion",
+        "example": "Deforestation accelerates soil erosion on hillsides.",
+        "exampleCn": "森林砍伐加剧山坡水土流失。",
+        "ielts": "环境类话题：erode (v.) / erosion control",
+        "syn": "wear, weathering"
+      },
+      {
+        "word": "desertification",
+        "phonetic": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+        "pos": "n.",
+        "meaning": "荒漠化",
+        "emoji": "🏜️",
+        "collocations": "combat desertification / land desertification",
+        "example": "Overgrazing contributes to desertification in dry regions.",
+        "exampleCn": "过度放牧导致干旱地区荒漠化。",
+        "ielts": "环境类进阶词：desertify (v.)",
+        "syn": "land degradation"
+      },
+      {
+        "word": "monsoon",
+        "phonetic": "/mɒnˈsuːn/",
+        "pos": "n.",
+        "meaning": "季风",
+        "emoji": "🌧️",
+        "collocations": "monsoon season / monsoon rains",
+        "example": "Erratic monsoon rains threaten crop yields.",
+        "exampleCn": "不稳定的季风降雨威胁农作物产量。",
+        "ielts": "环境/气候类：seasonal monsoon patterns",
+        "syn": "seasonal wind"
+      },
+      {
+        "word": "watershed",
+        "phonetic": "/ˈwɔːtəʃed/",
+        "pos": "n.",
+        "meaning": "流域；分水岭（喻转折点）",
+        "emoji": "💧",
+        "collocations": "watershed management / a watershed moment",
+        "example": "Protecting upstream forests safeguards the entire watershed.",
+        "exampleCn": "保护上游森林可保障整个流域。",
+        "ielts": "环境/社会类一词多义：a watershed moment（转折点）",
+        "syn": "drainage basin, turning point"
+      }
+    ]
+  },
+  {
+    "day": 41,
+    "slogan": "天天五词，稳步进阶 ❄️",
+    "summary": "今日 5 词聚焦「经济 · 宏观」话题，适配财政政策与经济调控类作文。",
+    "writing": {
+      "topic": "经济 · 宏观",
+      "en": "Prudent fiscal policy can cushion an economy against shocks without fuelling long-term debt.",
+      "cn": "审慎的财政政策可缓冲经济冲击，而不推高长期债务。",
+      "highlight": "can cushion... against...（缓冲）+ without fuelling（避免带来），经济类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "fiscal",
+        "phonetic": "/ˈfɪskl/",
+        "pos": "adj.",
+        "meaning": "财政的",
+        "emoji": "🏛️",
+        "collocations": "fiscal policy / fiscal deficit / fiscal year",
+        "example": "Governments adjust fiscal policy to manage demand.",
+        "exampleCn": "政府调整财政政策以管理总需求。",
+        "ielts": "经济类高频：fiscal vs monetary policy",
+        "syn": "budgetary, financial"
+      },
+      {
+        "word": "monetary",
+        "phonetic": "/ˈmʌnɪtri/",
+        "pos": "adj.",
+        "meaning": "货币的",
+        "emoji": "💴",
+        "collocations": "monetary policy / monetary supply",
+        "example": "Central banks use monetary policy to control inflation.",
+        "exampleCn": "央行运用货币政策控制通胀。",
+        "ielts": "经济类高频：monetary policy",
+        "syn": "currency, financial"
+      },
+      {
+        "word": "stimulus",
+        "phonetic": "/ˈstɪmjələs/",
+        "pos": "n.",
+        "meaning": "刺激（政策），提振",
+        "emoji": "⚡",
+        "collocations": "economic stimulus / stimulus package",
+        "example": "A stimulus package helped revive the struggling sector.",
+        "exampleCn": "一揽子刺激计划帮助提振了困境行业。",
+        "ielts": "经济类话题：fiscal stimulus",
+        "syn": "boost, incentive"
+      },
+      {
+        "word": "austerity",
+        "phonetic": "/ɒˈsterəti/",
+        "pos": "n.",
+        "meaning": "紧缩（财政），节制",
+        "emoji": "📉",
+        "collocations": "austerity measures / fiscal austerity",
+        "example": "Austerity measures often spark public protest.",
+        "exampleCn": "紧缩措施常引发公众抗议。",
+        "ielts": "经济/政治类：austerity vs stimulus",
+        "syn": "retrenchment, thrift"
+      },
+      {
+        "word": "sovereign",
+        "phonetic": "/ˈsɒvrɪn/",
+        "pos": "adj. / n.",
+        "meaning": "主权的；君主",
+        "emoji": "🏛️",
+        "collocations": "sovereign debt / sovereign state",
+        "example": "Sovereign debt crises can ripple across global markets.",
+        "exampleCn": "主权债务危机可能波及全球市场。",
+        "ielts": "经济/政治类进阶词：sovereignty (n.)",
+        "syn": "independent, supreme"
+      }
+    ]
+  },
+  {
+    "day": 42,
+    "slogan": "词句沉淀，下笔从容 ❄️",
+    "summary": "今日 5 词聚焦「社会 · 公共治理」话题，适配政策制定与公众参与类作文。",
+    "writing": {
+      "topic": "社会 · 治理",
+      "en": "Policies drafted with public consultation are more likely to gain legitimacy and compliance.",
+      "cn": "经公众咨询起草的政策更可能获得正当性与自觉遵守。",
+      "highlight": "过去分词短语作后置定语 + be more likely to（更可能）+ 并列宾语，社会/政治类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "bureaucracy",
+        "phonetic": "/bjʊəˈrɒkrəsi/",
+        "pos": "n.",
+        "meaning": "官僚体制，繁文缛节",
+        "emoji": "📁",
+        "collocations": "excessive bureaucracy / cut bureaucracy",
+        "example": "Excessive bureaucracy slows down public service delivery.",
+        "exampleCn": "过度官僚作风拖慢公共服务供给。",
+        "ielts": "社会/政治类：bureaucratic (adj.)",
+        "syn": "red tape, administration"
+      },
+      {
+        "word": "legitimacy",
+        "phonetic": "/lɪˈdʒɪtɪməsi/",
+        "pos": "n.",
+        "meaning": "正当性，合法性",
+        "emoji": "⚖️",
+        "collocations": "political legitimacy / gain legitimacy",
+        "example": "Fair elections confer legitimacy on a government.",
+        "exampleCn": "公平选举赋予政府合法性。",
+        "ielts": "社会/政治类进阶词：legitimate (adj.)",
+        "syn": "validity, authority"
+      },
+      {
+        "word": "referendum",
+        "phonetic": "/ˌrefəˈrendəm/",
+        "pos": "n.",
+        "meaning": "公投，全民投票",
+        "emoji": "🗳️",
+        "collocations": "hold a referendum / referendum result",
+        "example": "The proposal was put to a national referendum.",
+        "exampleCn": "该提案被提交全国公投。",
+        "ielts": "社会/政治类：direct democracy",
+        "syn": "plebiscite, ballot"
+      },
+      {
+        "word": "policy",
+        "phonetic": "/ˈpɒləsi/",
+        "pos": "n.",
+        "meaning": "政策，方针",
+        "emoji": "📜",
+        "collocations": "public policy / introduce a policy",
+        "example": "Evidence-based policies are more effective than ideology.",
+        "exampleCn": "循证政策比意识形态更有效。",
+        "ielts": "大作文高频：policy-maker / policy intervention",
+        "syn": "strategy, measure"
+      },
+      {
+        "word": "mandate",
+        "phonetic": "/ˈmændeɪt/",
+        "pos": "n. / v.",
+        "meaning": "授权，命令；强制要求",
+        "emoji": "📌",
+        "collocations": "electoral mandate / mandate compliance",
+        "example": "The new law mandates recycling for all households.",
+        "exampleCn": "新法强制要求所有家庭进行垃圾分类回收。",
+        "ielts": "社会/政策类：mandatory (adj.)",
+        "syn": "authorisation, requirement"
+      }
+    ]
+  },
+  {
+    "day": 43,
+    "slogan": "词已备足，静待佳绩 ❄️",
+    "summary": "今日 5 词聚焦「综合 · 未来」话题，适配科技变革与趋势预测类作文。",
+    "writing": {
+      "topic": "综合 · 未来",
+      "en": "Rapid technological disruption is reshaping careers at an unprecedented pace, making adaptability essential.",
+      "cn": "快速的技术变革正以前所未有的速度重塑职业，使适应能力成为必需。",
+      "highlight": "现在进行时 + making...（现在分词作结果状语）+ at an unprecedented pace，趋势/未来类大作文高分句型"
+    },
+    "words": [
+      {
+        "word": "foresight",
+        "phonetic": "/ˈfɔːsaɪt/",
+        "pos": "n.",
+        "meaning": "远见，预见力",
+        "emoji": "🔭",
+        "collocations": "strategic foresight / lack of foresight",
+        "example": "Governments need foresight to prepare for future challenges.",
+        "exampleCn": "政府需要远见以应对未来挑战。",
+        "ielts": "社会/经济类：far-sighted (adj.)",
+        "syn": "vision, anticipation"
+      },
+      {
+        "word": "disrupt",
+        "phonetic": "/dɪsˈrʌpt/",
+        "pos": "v.",
+        "meaning": "颠覆，扰乱",
+        "emoji": "⚡",
+        "collocations": "disrupt traditional industries / disruptive technology",
+        "example": "New technologies disrupt established business models.",
+        "exampleCn": "新技术颠覆既有商业模式。",
+        "ielts": "科技/经济类：disruptive innovation",
+        "syn": "upend, disturb"
+      },
+      {
+        "word": "paradigm",
+        "phonetic": "/ˈpærədaɪm/",
+        "pos": "n.",
+        "meaning": "范式，典范",
+        "emoji": "🔄",
+        "collocations": "paradigm shift / dominant paradigm",
+        "example": "Remote work has triggered a paradigm shift in employment.",
+        "exampleCn": "远程办公引发了就业模式的范式转变。",
+        "ielts": "科技/社会类进阶词：a paradigm shift",
+        "syn": "model, framework"
+      },
+      {
+        "word": "unprecedented",
+        "phonetic": "/ʌnˈpresɪdentɪd/",
+        "pos": "adj.",
+        "meaning": "前所未有的",
+        "emoji": "🚀",
+        "collocations": "unprecedented scale / unprecedented change",
+        "example": "The pace of change is unprecedented in human history.",
+        "exampleCn": "这一变革速度在人类史上前所未有。",
+        "ielts": "趋势/环境类高频：at an unprecedented rate",
+        "syn": "unparalleled｜反义：precedented"
+      },
+      {
+        "word": "trajectory",
+        "phonetic": "/trəˈdʒektəri/",
+        "pos": "n.",
+        "meaning": "轨迹，发展走向",
+        "emoji": "📈",
+        "collocations": "growth trajectory / career trajectory",
+        "example": "The trajectory of AI adoption shows no sign of slowing.",
+        "exampleCn": "AI 普及的上升势头没有放缓迹象。",
+        "ielts": "趋势/经济类进阶词：on an upward trajectory",
+        "syn": "course, path"
+      }
+    ]
   }
 ]

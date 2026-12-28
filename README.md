@@ -67,7 +67,7 @@ Actions 标签 → 选择「每日雅思词汇·双群图片推送」→ Run wor
 
 ## 词库维护
 
-- `bank.json` 已预置 **Day 4–Day 13 共 10 天、50 个不重复高频词**（覆盖教育、科技、环境、社会、经济、健康），与历史 Day 1–3 完全去重。
+- `bank.json` 已预置 **Day 4–Day 43 共 40 天、200 个不重复高频词**（覆盖教育、科技、环境、社会、经济、健康、法治、心理、贸易、能源、文化、治理等学术话题，每日 5 词 + 1 写作金句），与历史 Day 1–3 完全去重，可供约 40 天自动推送。
 - 词库耗尽后任务会报错并停止（不会重复推送），按 `bank.json` 现有结构追加新日条目即可；追加前请对照 `ledger.md` 去重。
 - 每日条目结构：`day`、`slogan`、`summary`、`writing{topic,en,cn,highlight}`、`words[5]{word,phonetic,pos,meaning,emoji,collocations,example,exampleCn,ielts,syn}`。
 
