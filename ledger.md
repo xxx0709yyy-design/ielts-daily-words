@@ -32,3 +32,10 @@
 3. assimilate
 4. cohesion
 5. stereotype
+
+### Day 5（2026-12-29）
+1. automate
+2. artificial
+3. privacy
+4. surveillance
+5. obsolete
