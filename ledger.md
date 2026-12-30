@@ -39,3 +39,10 @@
 3. privacy
 4. surveillance
 5. obsolete
+
+### Day 6（2026-12-30）
+1. emissions
+2. conservation
+3. biodiversity
+4. depletion
+5. resilient
