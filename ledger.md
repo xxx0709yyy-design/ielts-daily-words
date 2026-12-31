@@ -46,3 +46,10 @@
 3. biodiversity
 4. depletion
 5. resilient
+
+### Day 7（2026-12-31）
+1. inflation
+2. productivity
+3. recession
+4. employment
+5. inequality
