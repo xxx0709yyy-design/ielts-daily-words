@@ -53,3 +53,10 @@
 3. recession
 4. employment
 5. inequality
+
+### Day 8（2027-01-02）
+1. pedagogy
+2. literacy
+3. retention
+4. assessment
+5. discipline
